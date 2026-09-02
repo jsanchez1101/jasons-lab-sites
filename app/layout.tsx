@@ -14,19 +14,19 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_ORIGIN ?? "http://localhost:3000"),
-  title: "Jason's Lab — ML Security & Network Engineering",
+  title: "Jason's Safe Space — ML Security & Network Engineering",
   description:
     "Jason Sanchez builds machine-learning security systems, detection pipelines, and local network agents.",
   openGraph: {
-    title: "Jason's Lab — ML Security & Network Engineering",
+    title: "Jason's Safe Space — ML Security & Network Engineering",
     description:
       "Machine-learning security systems, detection pipelines, spiking neural networks, and local network agents.",
     type: "website",
-    images: [{ url: "/og.png", width: 1730, height: 909, alt: "Jason's Lab" }],
+    images: [{ url: "/og.png", width: 1730, height: 909, alt: "Jason's Safe Space" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jason's Lab — ML Security & Network Engineering",
+    title: "Jason's Safe Space — ML Security & Network Engineering",
     description:
       "Machine-learning security systems, detection pipelines, spiking neural networks, and local network agents.",
     images: ["/og.png"],
