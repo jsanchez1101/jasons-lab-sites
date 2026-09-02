@@ -1,0 +1,102 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { getProject, projects, type Project } from "../project-data";
+
+type ProjectPageProps = { params: Promise<{ slug: string }> };
+
+export function generateStaticParams() {
+  return projects.map(({ slug }) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {
+  const project = getProject((await params).slug);
+  if (!project) return {};
+  const title = `${project.title} — Jason's Lab`;
+  return {
+    title,
+    description: project.summary,
+    openGraph: { title, description: project.summary, type: "article", images: [] },
+    twitter: { card: "summary", title, description: project.summary, images: [] },
+  };
+}
+
+function NetworkVisualization() {
+  return (
+    <div className="visualStage networkStage" aria-label="Three-router OSPF topology queried by a local agent">
+      <div className="topologyCanvas">
+        <span className="topologyLine line12" /><span className="topologyLine line23" /><span className="topologyLine line31" />
+        <div className="routerNode node1"><b>R1</b><small>10.0.12.1</small><i>OSPF · FULL</i></div>
+        <div className="routerNode node2"><b>R2</b><small>10.0.23.2</small><i>OSPF · FULL</i></div>
+        <div className="routerNode node3"><b>R3</b><small>10.0.31.3</small><i>OSPF · FULL</i></div>
+        <div className="agentConsole"><p>$ agent.py</p><span>tool → show ip ospf neighbor</span><span>evidence → 2 adjacencies / FULL</span><strong>answer grounded ✓</strong></div>
+      </div>
+      <div className="visualLegend"><span><i className="safeDot" /> allowlisted command</span><span><i className="liveDot" /> live device evidence</span></div>
+    </div>
+  );
+}
+
+function DnsVisualization() {
+  return (
+    <div className="visualStage dnsStage" aria-label="Detection comparison between response metadata and windowed query-name features">
+      <div className="chartHeader"><span>HELD-OUT DETECTION @ 5% FPR</span><b>51,536 WINDOWS</b></div>
+      <div className="barChart">
+        <div className="chartScale"><span>100</span><span>75</span><span>50</span><span>25</span><span>0</span></div>
+        <div className="barGroup weakBar"><div className="bar"><i /></div><strong>18.5%</strong><p>Response metadata</p></div>
+        <div className="barGroup strongBar"><div className="bar"><i /></div><strong>99.98%</strong><p>Windowed query behavior</p></div>
+      </div>
+      <div className="auditStrip"><span>NO DUPLICATE WINDOWS</span><span>PERMUTATION NULL</span><span>PAYLOAD HOLDOUT</span></div>
+    </div>
+  );
+}
+
+function LifVisualization() {
+  const voltage = [18, 25, 33, 42, 52, 65, 80, 22, 28, 39, 54, 70, 88, 20, 27, 36, 48, 61, 76, 92, 21, 30, 44, 58];
+  return (
+    <div className="visualStage lifStage" aria-label="Leaky integrate-and-fire voltage trace and winner-take-all motor circuit">
+      <div className="traceHeader"><span>MEMBRANE POTENTIAL</span><b>THRESHOLD −50 mV</b></div>
+      <div className="voltagePlot"><span className="thresholdLine">FIRE</span>{voltage.map((height, index) => <i key={index} style={{ height: `${height}%` }} />)}</div>
+      <div className="circuitFlow">
+        <div className="circuitNode inputNode">SENSORY<small>current</small></div><span>→</span>
+        <div className="circuitNode neuronNode">LIF<small>spikes</small></div><span>→</span>
+        <div className="motorPair"><div className="circuitNode winnerNode">LEFT<small>winner</small></div><b>⊣</b><div className="circuitNode loserNode">RIGHT<small>inhibited</small></div></div>
+      </div>
+    </div>
+  );
+}
+
+function ProjectVisualization({ project }: { project: Project }) {
+  if (project.visualization === "network") return <NetworkVisualization />;
+  if (project.visualization === "dns") return <DnsVisualization />;
+  return <LifVisualization />;
+}
+
+export default async function ProjectPage({ params }: ProjectPageProps) {
+  const project = getProject((await params).slug);
+  if (!project) notFound();
+
+  return (
+    <main className="caseMain">
+      <nav className="caseNav" aria-label="Project navigation"><a className="wordmark" href="/">JS<span>/LAB</span></a><a href="/#projects">← Back to the bedroom</a></nav>
+      <header className="caseHero">
+        <p>{project.eyebrow}</p><span>{project.status}</span>
+        <h1>{project.title}</h1><strong>{project.result}</strong><p className="caseSummary">{project.summary}</p>
+        <div className="stackRow">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
+      </header>
+      <section className="visualSection">
+        <div className="visualLabel"><span>LIVE MODEL / 01</span><p>A visual explanation of the system&apos;s core behavior.</p></div>
+        <ProjectVisualization project={project} />
+      </section>
+      <section className="caseMetrics">{project.metrics.map((metric) => <div key={metric.label}><strong>{metric.value}</strong><span>{metric.label}</span></div>)}</section>
+      <section className="caseNarrative">
+        <article><span>01 / PROBLEM</span><h2>What had to change.</h2><p>{project.problem}</p></article>
+        <article><span>02 / BUILD</span><h2>How the system works.</h2><p>{project.build}</p></article>
+        <article><span>03 / PROOF</span><h2>Why the result holds up.</h2><p>{project.proof}</p></article>
+      </section>
+      <section className="sourceSection">
+        <div><p>IMPLEMENTATION NOTES</p><ul>{project.notes.map((note) => <li key={note}>{note}</li>)}</ul></div>
+        <div className="sourceCta"><p>Want the code and full documentation?</p><a href={project.repo}>View source on GitHub <span>↗</span></a></div>
+      </section>
+      <footer className="caseFooter"><a href="/">Jason&apos;s Lab</a><span>Built in New Jersey · 2026</span></footer>
+    </main>
+  );
+}

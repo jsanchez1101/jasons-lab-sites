@@ -1,26 +1,4 @@
-const projects = [
-  {
-    eyebrow: "LOCAL LLM · NETWORK AUTOMATION",
-    title: "Homelab NetOps Agent",
-    result: "7.1 → 7.9 / 12",
-    body: "A framework-free Qwen2.5-3B agent that selects allowlisted VyOS commands, queries a live three-router OSPF lab, and answers from device evidence.",
-    href: "https://github.com/jsanchez1101/Homelab-netops-agent",
-  },
-  {
-    eyebrow: "DETECTION ENGINEERING · DNS",
-    title: "DNS Exfiltration Detector",
-    result: "99.98% detection",
-    body: "A leakage-audited Random Forest pipeline built around windowed query-name behavior, validated at a fixed 5% false-positive rate.",
-    href: "https://github.com/jsanchez1101/DNS-Exfiltration-Detector",
-  },
-  {
-    eyebrow: "SPIKING NEURAL NETWORKS · PYGAME",
-    title: "LIF Snake",
-    result: "From-scratch SNN",
-    body: "A biologically inspired Snake controller built from leaky integrate-and-fire neurons, synapses, recurrent circuits, and winner-take-all motor decisions—without ML frameworks.",
-    href: "https://github.com/jsanchez1101/LIF_Snake",
-  },
-];
+import { projects } from "./projects/project-data";
 
 export default function Home() {
   return (
@@ -32,14 +10,10 @@ export default function Home() {
             <a href="#projects">Projects</a><a href="#about">About</a><a href="mailto:jjsanchez1101@gmail.com">Contact</a>
           </div>
         </nav>
-        <div className="heroCopy">
+        <div className="heroCopy roomTitle">
           <p className="kicker"><span /> BEDROOM LAB · NEW JERSEY</p>
-          <h1>Built from the<br /><em>bedroom up.</em></h1>
-          <p className="intro">I build machine-learning security systems, detection pipelines, and local network agents—then test whether they actually work.</p>
-          <div className="heroActions">
-            <a className="primaryButton" href="#projects">Enter the lab <span>↘</span></a>
-            <a className="textLink" href="https://github.com/jsanchez1101">GitHub ↗</a>
-          </div>
+          <h1>Jason&apos;s<br /><em>bedroom lab.</em></h1>
+          <p className="intro">Three systems live in this room. Explore the highlighted objects to open each build.</p>
         </div>
         <div className="roomWrap" aria-label="Interactive bedroom lab">
           <div className="room">
@@ -56,9 +30,9 @@ export default function Home() {
             <div className="lamp" aria-hidden="true"><span /><i /></div>
             <div className="rack" aria-hidden="true"><i><b /></i><i><b /></i><i><b /></i></div>
             <div className="rug" aria-hidden="true" />
-            <a className="hotspot hProjects" href="#projects" aria-label="Open projects"><span className="pulse" /><b>01</b><small>PROJECTS</small></a>
-            <a className="hotspot hNetwork" href="https://github.com/jsanchez1101/Homelab-netops-agent" aria-label="Open the Homelab NetOps Agent project"><span className="pulse" /><b>02</b><small>THE HOMELAB</small></a>
-            <a className="hotspot hResume" href="#about" aria-label="Read about Jason"><span className="pulse" /><b>03</b><small>ABOUT</small></a>
+            <a className="hotspot hNetops" href="/projects/netops-agent" aria-label="Open the Homelab NetOps Agent case study"><span className="pulse" /><b>01</b><small>NETOPS AGENT</small></a>
+            <a className="hotspot hDns" href="/projects/dns-exfiltration" aria-label="Open the DNS Exfiltration Detector case study"><span className="pulse" /><b>02</b><small>DNS DETECTOR</small></a>
+            <a className="hotspot hLif" href="/projects/lif-snake" aria-label="Open the LIF Snake case study"><span className="pulse" /><b>03</b><small>LIF SNAKE</small></a>
           </div>
           <p className="roomHint"><span>●</span> Explore the highlighted objects</p>
         </div>
@@ -70,15 +44,15 @@ export default function Home() {
         <div className="sectionHeading"><p>SELECTED BUILDS / 2026</p><h2>Work from the lab.</h2></div>
         <div className="projectGrid">
           {projects.map((project, index) => (
-            <a className="projectCard" href={project.href} key={project.title}>
-              <div className="cardTop"><span>0{index + 1}</span><b>↗</b></div><p>{project.eyebrow}</p><h3>{project.title}</h3><strong>{project.result}</strong><div className="meter"><i /></div><small>{project.body}</small>
+            <a className="projectCard" href={`/projects/${project.slug}`} key={project.title}>
+              <div className="cardTop"><span>0{index + 1}</span><b>→</b></div><p>{project.eyebrow}</p><h3>{project.title}</h3><strong>{project.result}</strong><div className="meter"><i /></div><small>{project.summary}</small>
             </a>
           ))}
         </div>
       </section>
       <section className="aboutSection" id="about">
         <p>ABOUT THE BUILDER</p><h2>Computer Science graduate focused on the intersection of applied machine learning and network security.</h2>
-        <div className="aboutLinks"><a href="mailto:jjsanchez1101@gmail.com">Email ↗</a><a href="https://linkedin.com/in/jason-sanchez-b82687275">LinkedIn ↗</a><a href="https://github.com/jsanchez1101">GitHub ↗</a></div>
+        <div className="aboutLinks"><a href="mailto:jjsanchez1101@gmail.com">Email ↗</a><a href="https://linkedin.com/in/jason-sanchez-b82687275">LinkedIn ↗</a></div>
       </section>
     </main>
   );
