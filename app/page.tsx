@@ -3,31 +3,34 @@
 import { useEffect, useState } from "react";
 import { projects } from "./projects/project-data";
 
-function getEasternRoomState() {
+type RoomState = { mode: "day" | "night"; label: string };
+
+function getEasternRoomState(): RoomState {
+  const now = new Date();
   const parts = new Intl.DateTimeFormat("en-US", {
     timeZone: "America/New_York",
     hour: "numeric",
     minute: "2-digit",
     hour12: true,
     weekday: "short",
-  }).formatToParts(new Date());
+  }).formatToParts(now);
   const hour = Number(parts.find((part) => part.type === "hour")?.value ?? 12);
   const period = parts.find((part) => part.type === "dayPeriod")?.value ?? "PM";
   const hour24 = (hour % 12) + (period === "PM" ? 12 : 0);
   return {
-    mode: hour24 >= 7 && hour24 < 19 ? "day" : "night",
+    mode: hour24 >= 7 && hour24 < 19 ? "day" : "night" as "day" | "night",
     label: new Intl.DateTimeFormat("en-US", {
       timeZone: "America/New_York",
       hour: "numeric",
       minute: "2-digit",
       hour12: true,
       timeZoneName: "short",
-    }).format(new Date()),
+    }).format(now),
   };
 }
 
 export default function Home() {
-  const [roomState, setRoomState] = useState({ mode: "night", label: "Eastern Time" });
+  const [roomState, setRoomState] = useState<RoomState>(getEasternRoomState);
 
   useEffect(() => {
     const updateRoom = () => setRoomState(getEasternRoomState());
@@ -38,22 +41,29 @@ export default function Home() {
 
   return (
     <main>
-      <section className={`hero roomHero ${roomState.mode}`} id="top">
+      <a className="skipLink" href="#projects">Skip to projects</a>
+      <section className={`roomHero ${roomState.mode}`} id="top" suppressHydrationWarning>
         <div className="roomWrap" aria-label={`Jason's Safe Space, shown in ${roomState.mode} lighting based on Eastern Time`}>
           <div className="room">
             <div className="ledStrip" aria-hidden="true" />
-            <div className="wallGlow" />
+            <div className="wallGlow" aria-hidden="true" />
+            <div className="windowSpill" aria-hidden="true" />
+            <div className="floorPool" aria-hidden="true" />
             <nav className="roomNav" aria-label="Primary navigation">
               <a className="wordmark" href="#top" aria-label="Jason's Safe Space home">JS<span>/SAFE SPACE</span></a>
               <div className="navLinks"><a href="#projects">Projects</a><a href="#about">About</a><a href="mailto:jjsanchez1101@gmail.com">Contact</a></div>
             </nav>
             <div className="safeSpaceCopy">
               <p className="kicker"><span /> NEW JERSEY · PERSONAL LAB</p>
-              <h1>Jason&apos;s<br /><em>safe space.</em></h1>
+              <h1>Jason&apos;s <em>safe space.</em></h1>
               <p className="intro">Where networks, machine learning, and strange little experiments come alive. Pick an object and explore what I&apos;ve built.</p>
             </div>
             <div className="window" aria-hidden="true"><span className="sun" /><span className="moon" /><span className="star s1" /><span className="star s2" /><span className="star s3" /><i /><i /></div>
-            <div className="poster" aria-hidden="true"><b>OSPF</b><span>AREA 0</span></div>
+            <div className="poster topologyPrint" aria-hidden="true">
+              <span className="printNode printNodeOne" /><span className="printNode printNodeTwo" /><span className="printNode printNodeThree" />
+              <i className="printLine printLineOne" /><i className="printLine printLineTwo" /><i className="printLine printLineThree" />
+              <small>home network / 03</small>
+            </div>
             <div className="shelf" aria-hidden="true"><i /><i /><i /><i /><i /></div>
             <div className="bed" aria-hidden="true"><span /><i /></div>
             <div className="desk" aria-hidden="true">
@@ -64,12 +74,12 @@ export default function Home() {
             <div className="lamp" aria-hidden="true"><span /><i /></div>
             <div className="rack" aria-hidden="true"><i><b /></i><i><b /></i><i><b /></i></div>
             <div className="rug" aria-hidden="true" />
-            <a className="hotspot hNetops" href="/projects/netops-agent" aria-label="Open the Homelab NetOps Agent case study"><span className="pulse" /><b>01</b><small>NETOPS AGENT</small></a>
-            <a className="hotspot hDns" href="/projects/dns-exfiltration" aria-label="Open the DNS Exfiltration Detector case study"><span className="pulse" /><b>02</b><small>DNS DETECTOR</small></a>
-            <a className="hotspot hLif" href="/projects/lif-snake" aria-label="Open the LIF Snake case study"><span className="pulse" /><b>03</b><small>LIF SNAKE</small></a>
-            <div className="roomStatus" aria-label="Current status">
+            <a className="hotspot hNetops" href="/projects/netops-agent" aria-label="Open the Homelab NetOps Agent case study"><span className="pulse" aria-hidden="true" /><b>01</b><small>NETOPS AGENT</small></a>
+            <a className="hotspot hDns" href="/projects/dns-exfiltration" aria-label="Open the DNS Exfiltration Detector case study"><span className="pulse" aria-hidden="true" /><b>02</b><small>DNS DETECTOR</small></a>
+            <a className="hotspot hLif" href="/projects/lif-snake" aria-label="Open the LIF Snake case study"><span className="pulse" aria-hidden="true" /><b>03</b><small>LIF SNAKE</small></a>
+            <div className="roomStatus">
               <p><span className="online" /> AVAILABLE FOR JUNIOR ROLES</p>
-              <p><span className="timeDot" /> {roomState.label} · {roomState.mode.toUpperCase()} LIGHTING</p>
+              <p suppressHydrationWarning><span className="timeDot" /> {roomState.label} · {roomState.mode.toUpperCase()} LIGHTING</p>
             </div>
           </div>
           <p className="roomHint"><span>●</span> The room follows Eastern Time · select a glowing object</p>
@@ -80,7 +90,7 @@ export default function Home() {
         <div className="projectGrid">
           {projects.map((project, index) => (
             <a className="projectCard" href={`/projects/${project.slug}`} key={project.title}>
-              <div className="cardTop"><span>0{index + 1}</span><b>→</b></div><p>{project.eyebrow}</p><h3>{project.title}</h3><strong>{project.result}</strong><div className="meter"><i /></div><small>{project.summary}</small>
+              <div className="cardTop"><span>0{index + 1}</span><b>→</b></div><p>{project.eyebrow}</p><h3>{project.title}</h3><strong>{project.result}</strong><small>{project.summary}</small>
             </a>
           ))}
         </div>

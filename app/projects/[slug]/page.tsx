@@ -73,17 +73,20 @@ function ProjectVisualization({ project }: { project: Project }) {
 export default async function ProjectPage({ params }: ProjectPageProps) {
   const project = getProject((await params).slug);
   if (!project) notFound();
+  const projectIndex = projects.findIndex(({ slug }) => slug === project.slug);
+  const nextProject = projects[(projectIndex + 1) % projects.length];
 
   return (
-    <main className="caseMain">
-      <nav className="caseNav" aria-label="Project navigation"><a className="wordmark" href="/">JS<span>/LAB</span></a><a href="/#projects">← Back to the bedroom</a></nav>
+    <main className={`caseMain case-${project.visualization}`}>
+      <nav className="caseNav" aria-label="Project navigation"><a className="wordmark" href="/">JS<span>/SAFE SPACE</span></a><a href="/#projects">← Back to the room</a></nav>
       <header className="caseHero">
-        <p>{project.eyebrow}</p><span>{project.status}</span>
-        <h1>{project.title}</h1><strong>{project.result}</strong><p className="caseSummary">{project.summary}</p>
+        <div className="caseAmbient" aria-hidden="true" />
+        <p>0{projectIndex + 1} · {project.eyebrow}</p><span>{project.status}</span>
+        <h1>{project.title}</h1><div className="caseResult"><small>MEASURED RESULT</small><strong>{project.result}</strong></div><p className="caseSummary">{project.summary}</p>
         <div className="stackRow">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
       </header>
       <section className="visualSection">
-        <div className="visualLabel"><span>LIVE MODEL / 01</span><p>A visual explanation of the system&apos;s core behavior.</p></div>
+        <div className="visualLabel"><span>SYSTEM VIEW / 01</span><p>A visual explanation of the system&apos;s core behavior.</p></div>
         <ProjectVisualization project={project} />
       </section>
       <section className="caseMetrics">{project.metrics.map((metric) => <div key={metric.label}><strong>{metric.value}</strong><span>{metric.label}</span></div>)}</section>
@@ -96,7 +99,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         <div><p>IMPLEMENTATION NOTES</p><ul>{project.notes.map((note) => <li key={note}>{note}</li>)}</ul></div>
         <div className="sourceCta"><p>Want the code and full documentation?</p><a href={project.repo}>View source on GitHub <span>↗</span></a></div>
       </section>
-      <footer className="caseFooter"><a href="/">Jason&apos;s Lab</a><span>Built in New Jersey · 2026</span></footer>
+      <footer className="caseFooter"><a href="/">Jason&apos;s Safe Space</a><a className="nextProject" href={`/projects/${nextProject.slug}`}><small>NEXT PROJECT</small>{nextProject.title} →</a></footer>
     </main>
   );
 }
