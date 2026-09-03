@@ -64,8 +64,12 @@ export default function Home() {
               <i className="printLine printLineOne" /><i className="printLine printLineTwo" /><i className="printLine printLineThree" />
               <small>home network / 03</small>
             </div>
-            <div className="shelf" aria-hidden="true"><i /><i /><i /><i /><i /></div>
-            <div className="bed" aria-hidden="true"><span /><i /></div>
+            <div className="shelf" aria-hidden="true"><span className="books"><i /><i /><i /><i /><i /></span></div>
+            <div className="bed" aria-hidden="true">
+              <span className="headboard" />
+              <span className="mattress"><i className="pillow" /><i className="quilt" /></span>
+              <span className="bedFrame" />
+            </div>
             <div className="desk" aria-hidden="true">
               <div className="monitor monitorOne"><span>R1 ─ R2</span><small>╲ │ ╱<br /> R3</small></div>
               <div className="monitor monitorTwo"><span>$ agent.py</span><small>show ip ospf<br /><b>2 neighbors</b></small></div>
