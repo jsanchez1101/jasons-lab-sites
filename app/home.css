@@ -174,12 +174,13 @@
 .star { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: white; }
 .s1 { left: 16%; top: 22%; }.s2 { left: 30%; top: 66%; }.s3 { left: 70%; top: 72%; }
 
-.poster { position: absolute; z-index: 3; left: 45%; top: 25%; width: 15%; height: 18%; border: 4px solid #57372c; background: #e5c8aa; color: #2f1d18; transform: rotate(-1deg); box-shadow: 0 6px 14px rgba(0, 0, 0, .25); }
+.poster { position: absolute; z-index: 3; left: 49%; top: 23%; width: 14%; height: 18%; border: 4px solid #57372c; background: #e5c8aa; color: #2f1d18; transform: rotate(-1deg); box-shadow: 0 6px 14px rgba(0, 0, 0, .25); }
 .topologyPrint { background: linear-gradient(145deg,#ead3b6,#dcb894); }
 .topologyPrint::before { content: ""; position: absolute; inset: 8%; border: 1px solid rgba(47,29,24,.16); }
-.printNode { position: absolute; z-index: 2; width: 11px; height: 11px; border: 2px solid #703d2b; border-radius: 50%; background: #e8c9a8; box-shadow: 0 0 0 3px rgba(112,61,43,.08); }
-.printNodeOne { left: 24%; top: 26%; }.printNodeTwo { right: 22%; top: 30%; }.printNodeThree { left: 46%; bottom: 24%; }
-.printLine { position: absolute; z-index: 1; height: 1px; background: #8b5b45; transform-origin: left center; }.printLineOne { left: 28%; top: 31%; width: 46%; transform: rotate(5deg); }.printLineTwo { left: 28%; top: 34%; width: 37%; transform: rotate(48deg); }.printLineThree { right: 27%; top: 36%; width: 36%; transform: rotate(128deg); transform-origin: right center; }
+.topologyPrint svg { position: absolute; z-index: 2; inset: 10% 10% 14%; width: 80%; height: 76%; overflow: visible; }
+.topologyPrint path { fill: none; stroke: #8b5b45; stroke-width: 1.4; }
+.topologyPrint circle { fill: #e8c9a8; stroke: #703d2b; stroke-width: 2; }
+.topologyPrint text { fill: #754d3a; font: 600 6px/1 var(--font-plex-mono),monospace; letter-spacing: .06em; }
 .topologyPrint small { position: absolute; left: 12%; bottom: 9%; color: #754d3a; font: 500 6px/1 var(--font-plex-mono),monospace; letter-spacing: .11em; text-transform: uppercase; }
 .shelf { position: absolute; z-index: 3; left: 40%; top: 16%; width: 24%; height: 12px; border-radius: 1px; background: linear-gradient(#6d3c27, #4b281a); box-shadow: 0 8px 14px rgba(0, 0, 0, .3); }
 .books { position: absolute; left: 7%; bottom: 100%; height: 48px; display: flex; align-items: flex-end; gap: 5px; }
@@ -221,7 +222,7 @@
   .safeSpaceCopy { left: 6%; top: 13%; width: 74%; }
   .safeSpaceCopy h1 { font-size: clamp(56px,12vw,86px); }
   .window { top: 43%; right: 5%; width: 29%; height: 20%; }
-  .poster { left: 53%; top: 28%; }.shelf { left: 56%; top: 23%; }.desk { width: 58%; left: 20%; bottom: 12%; }.bed { width: 38%; }
+  .poster { left: 53%; top: 45%; }.shelf { left: 56%; top: 40%; }.desk { width: 58%; left: 20%; bottom: 12%; }.bed { width: 38%; }
   .hNetops { left: 44%; top: 62%; }.hDns { left: 4%; bottom: 20%; }.hLif { left: 58%; top: 12%; }
   .roomHint { display: none; }.roomStatus { gap: 18px; }
   .projectGrid { grid-template-columns: 1fr; }.projectCard:last-child { grid-column: auto; }.sectionHeading { display: block; }.sectionHeading h2 { margin-top: 18px; }

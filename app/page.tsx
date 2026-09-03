@@ -60,8 +60,11 @@ export default function Home() {
             </div>
             <div className="window" aria-hidden="true"><span className="sun" /><span className="moon" /><span className="star s1" /><span className="star s2" /><span className="star s3" /><i /><i /></div>
             <div className="poster topologyPrint" aria-hidden="true">
-              <span className="printNode printNodeOne" /><span className="printNode printNodeTwo" /><span className="printNode printNodeThree" />
-              <i className="printLine printLineOne" /><i className="printLine printLineTwo" /><i className="printLine printLineThree" />
+              <svg viewBox="0 0 100 82" role="presentation">
+                <path d="M24 21 L76 25 L51 62 Z" />
+                <circle cx="24" cy="21" r="5" /><circle cx="76" cy="25" r="5" /><circle cx="51" cy="62" r="5" />
+                <text x="15" y="12">R1</text><text x="77" y="16">R2</text><text x="53" y="76">R3</text>
+              </svg>
               <small>home network / 03</small>
             </div>
             <div className="shelf" aria-hidden="true"><span className="books"><i /><i /><i /><i /><i /></span></div>
