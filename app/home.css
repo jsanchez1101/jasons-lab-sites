@@ -52,6 +52,18 @@
   box-shadow: 0 38px 110px rgba(0, 0, 0, .5), inset 0 0 105px rgba(69, 36, 19, .42);
 }
 
+.room::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 63% 0 0;
+  background:
+    linear-gradient(90deg, transparent 0 49.8%, rgba(255,220,184,.045) 50%, transparent 50.2%),
+    repeating-linear-gradient(96deg, transparent 0 86px, rgba(9,5,5,.18) 87px 89px);
+  opacity: .78;
+  pointer-events: none;
+}
+
 .room::after {
   content: "";
   position: absolute;
@@ -187,13 +199,10 @@
 .books i { display: block; width: 20px; height: 42px; border-radius: 1px 1px 0 0; background: #8f5f50; box-shadow: inset -3px 0 rgba(45,25,20,.16); transform-origin: bottom; }
 .books i:nth-child(2){height:34px;background:#45646e;transform:rotate(-1deg)}.books i:nth-child(3){height:39px;background:#c79b5d}.books i:nth-child(4){height:30px;background:#606a50;transform:rotate(2deg)}.books i:nth-child(5){height:36px;background:#704956}
 
-.bed { position: absolute; z-index: 3; right: -1%; bottom: 5%; width: 34%; height: 27%; filter: drop-shadow(-12px 18px 18px rgba(0,0,0,.28)); }
-.headboard { position: absolute; right: 0; top: 0; width: 12%; height: 78%; border-radius: 10px 0 0 3px; background: linear-gradient(90deg,#513126,#38211c); box-shadow: inset 3px 0 rgba(255,190,125,.08); }
-.mattress { position: absolute; left: 0; right: 4%; top: 24%; height: 53%; overflow: hidden; border: 2px solid rgba(78,46,34,.4); border-radius: 14px 3px 5px 8px; background: linear-gradient(150deg,#e7d7bf,#a98970 78%); box-shadow: inset 0 -7px rgba(73,43,32,.12); transform: skewY(-1deg); }
-.pillow { position: absolute; right: 8%; top: 12%; width: 31%; height: 38%; border: 1px solid rgba(100,68,49,.2); border-radius: 10px 14px 9px 12px; background: #f1e5d2; box-shadow: 0 4px 9px rgba(74,41,28,.15); transform: rotate(-4deg); }
-.quilt { position: absolute; left: -2%; right: 0; bottom: 0; height: 42%; border-top: 2px solid #ae6848; background: repeating-linear-gradient(90deg,#713f2c 0 42px,#7f4931 42px 45px); }
-.bedFrame { position: absolute; left: 3%; right: 3%; bottom: 13%; height: 8%; border-radius: 0 0 4px 4px; background: #43281f; box-shadow: 13px 28px 0 -10px #362019,-8px 28px 0 -10px #362019; }
 .desk { position: absolute; z-index: 3; width: 47%; height: 39%; left: 22%; bottom: 11%; }.deskTop { position: absolute; left: 0; right: 0; top: 55%; height: 8%; background: #6f3922; box-shadow: 0 9px 18px rgba(0,0,0,.42); }.drawer { position: absolute; right: 3%; top: 63%; width: 18%; height: 32%; background: #3f281f; border-top: 2px solid #704633; }.keyboard { position: absolute; z-index: 4; width: 29%; height: 5%; left: 34%; top: 49%; background: #252c34; transform: skewX(-16deg); border: 1px solid #4b5963; }
+.wifiRouter { position: absolute; z-index: 5; right: 2.5%; top: 42%; width: 34px; height: 29px; border: 1px solid rgba(225,230,232,.72); border-radius: 6px 6px 4px 4px; background: linear-gradient(145deg,#fff,#d9dcde); box-shadow: 0 5px 8px rgba(11,7,6,.35),inset -4px -4px 7px rgba(94,100,106,.12); }
+.wifiRouter::before { content: ""; position: absolute; left: 3px; right: 3px; top: -4px; height: 8px; border-radius: 50%; background: #f8f9f9; border-top: 1px solid white; }
+.wifiRouter i { position: absolute; left: 50%; bottom: 4px; width: 3px; height: 3px; border-radius: 50%; background: #fff; box-shadow: 0 0 7px 2px rgba(255,255,255,.82); transform: translateX(-50%); }
 .monitor { position: absolute; z-index: 3; top: 5%; width: 34%; height: 40%; padding: 8px; border: 6px solid #262d36; background: #0a1118; color: #9fb7d7; box-shadow: 0 0 22px rgba(88, 130, 180, .2); font: 500 8px/1.4 var(--font-plex-mono), monospace; }.monitor::after { content: ""; position: absolute; left: 45%; top: 100%; width: 10%; height: 25%; background: #262d36; }.monitor span { display: block; margin-bottom: 6px; color: #c5c3bc; }.monitor small { font-size: 7px; }.monitor small b { color: #ffad64; }.monitorOne { left: 12%; transform: rotateY(8deg); }.monitorTwo { right: 12%; transform: rotateY(-8deg); }
 .lamp { position: absolute; z-index: 4; left: 12%; bottom: 24%; width: 12%; height: 34%; }.lamp i { position: absolute; left: 48%; top: 25%; width: 4px; height: 72%; background: #8c5433; }.lamp span { position: absolute; top: 0; width: 100%; height: 28%; clip-path: polygon(22% 0,78% 0,100% 100%,0 100%); background: #ee7624; box-shadow: 0 0 24px rgba(255, 110, 25, .9), 0 0 66px rgba(255, 116, 20, .62); }
 .rack { position: absolute; z-index: 3; left: 5%; bottom: 4%; width: 14%; height: 30%; padding: 8px 6px; border: 4px solid #343d46; background: #171d24; box-shadow: 0 10px 25px rgba(0,0,0,.4); }.rack i { display: block; position: relative; height: 22%; margin-bottom: 8%; border: 1px solid #4d5962; background: #252c32; }.rack b { position: absolute; right: 8%; top: 38%; width: 4px; height: 4px; border-radius: 50%; background: #ff7b18; box-shadow: -8px 0 #ffc866; animation: blink 2s infinite; }
@@ -225,7 +234,7 @@
   .safeSpaceCopy { left: 6%; top: 13%; width: 74%; }
   .safeSpaceCopy h1 { font-size: clamp(56px,12vw,86px); }
   .window { top: 43%; right: 5%; width: 29%; height: 20%; }
-  .poster { left: 53%; top: 45%; }.shelf { left: 56%; top: 40%; }.desk { width: 58%; left: 20%; bottom: 12%; }.bed { width: 38%; }
+  .poster { left: 53%; top: 45%; }.shelf { left: 56%; top: 40%; }.desk { width: 58%; left: 20%; bottom: 12%; }
   .hNetops { left: 44%; top: 62%; }.hDns { left: 4%; bottom: 20%; }.hLif { left: 58%; top: 12%; }
   .roomHint { display: none; }.roomStatus { gap: 18px; }
   .projectGrid { grid-template-columns: 1fr; }.projectCard:last-child { grid-column: auto; }.sectionHeading { display: block; }.sectionHeading h2 { margin-top: 18px; }
@@ -236,7 +245,7 @@
   .room { inset: 0; border-radius: 0; border-inline: 0; }
   .roomNav { left: 5%; right: 5%; top: 3.5%; }.navLinks { gap: 13px; }.navLinks a { font-size: 9px; }.wordmark { font-size: 12px; }
   .safeSpaceCopy { left: 6%; top: 11%; width: 88%; }.safeSpaceCopy h1 { font-size: clamp(50px,14vw,60px); }.safeSpaceCopy .intro { width: 92%; font-size: 14px; }
-  .poster { display: none; }.shelf { top: 40%; left: 47%; width: 30%; }.window { top: 42%; width: 37%; height: 19%; }.desk { width: 68%; left: 15%; bottom: 13%; }.bed { width: 40%; bottom: 6%; }.lamp { left: 5%; bottom: 27%; }.rack { left: 3%; bottom: 7%; width: 17%; }.rug { left: 22%; width: 60%; }
+  .poster { display: none; }.shelf { top: 40%; left: 47%; width: 30%; }.window { top: 42%; width: 37%; height: 19%; }.desk { width: 68%; left: 15%; bottom: 13%; }.lamp { left: 5%; bottom: 27%; }.rack { left: 3%; bottom: 7%; width: 17%; }.rug { left: 22%; width: 60%; }
   .hNetops { left: 40%; top: 61%; }.hDns { left: 3%; bottom: 19%; }.hLif { left: 47%; top: 37%; }
   .hotspot small { font-size: 9px; }.roomStatus { left: 5%; right: 5%; bottom: 2.5%; font-size: 10px; }.roomStatus p:last-child { display: none; }
   .projectsSection,.aboutSection { padding: 76px 18px; }.projectCard { min-height: 350px; padding: 22px; }

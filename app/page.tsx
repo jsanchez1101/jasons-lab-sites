@@ -43,15 +43,10 @@ export default function Home() {
               <small>home network / 03</small>
             </div>
             <div className="shelf" aria-hidden="true"><span className="books"><i /><i /><i /><i /><i /></span></div>
-            <div className="bed" aria-hidden="true">
-              <span className="headboard" />
-              <span className="mattress"><i className="pillow" /><i className="quilt" /></span>
-              <span className="bedFrame" />
-            </div>
             <div className="desk" aria-hidden="true">
               <div className="monitor monitorOne"><span>R1 ─ R2</span><small>╲ │ ╱<br /> R3</small></div>
               <div className="monitor monitorTwo"><span>$ agent.py</span><small>show ip ospf<br /><b>2 neighbors</b></small></div>
-              <div className="keyboard" /><div className="deskTop" /><div className="drawer" />
+              <div className="keyboard" /><div className="wifiRouter"><i /></div><div className="deskTop" /><div className="drawer" />
             </div>
             <div className="lamp" aria-hidden="true"><span /><i /></div>
             <div className="rack" aria-hidden="true"><i><b /></i><i><b /></i><i><b /></i></div>

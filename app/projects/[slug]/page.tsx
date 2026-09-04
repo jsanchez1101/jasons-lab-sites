@@ -33,14 +33,21 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
 
 function NetworkVisualization() {
   return (
-    <div className="visualStage networkStage" aria-label="Three-router OSPF topology queried by a local agent">
+    <div className="visualStage networkStage" aria-label="EVE-NG topology with Cloud0 and three VyOS routers in an OSPF area 0 full mesh">
       <div className="topologyCanvas">
-        <span className="topologyLine line12" /><span className="topologyLine line23" /><span className="topologyLine line31" />
-        <div className="routerNode node1"><b>R1</b><small>10.0.12.1</small><i>OSPF · FULL</i></div>
-        <div className="routerNode node2"><b>R2</b><small>10.0.23.2</small><i>OSPF · FULL</i></div>
-        <div className="routerNode node3"><b>R3</b><small>10.0.31.3</small><i>OSPF · FULL</i></div>
-        <div className="agentConsole"><p>$ agent.py</p><span>tool → show ip ospf neighbor</span><span>evidence → 2 adjacencies / FULL</span><strong>answer grounded ✓</strong></div>
+        <svg className="topologyLinks" viewBox="0 0 700 520" preserveAspectRatio="none" role="img" aria-label="Cloud0 management network above a full-mesh triangle of R1, R2, and R3">
+          <path className="managementLink" d="M350 49V72H110V145M350 72H590V145M350 72V395" />
+          <path className="ospfLink" d="M176 190H524M146 235L305 395M554 235L395 395" />
+        </svg>
+        <div className="eveCloud"><b>Cloud0</b><small>pnet0 · management</small></div>
+        <span className="subnetLabel subnet12">eth1 · 10.0.12.0/30 · eth1</span>
+        <span className="subnetLabel subnet13">eth2 · 10.0.13.0/30 · eth2</span>
+        <span className="subnetLabel subnet23">eth2 · 10.0.23.0/30 · eth1</span>
+        <div className="routerNode node1"><b>R1</b><small>lo · 1.1.1.1/32</small><i>VyOS · OSPF FULL</i></div>
+        <div className="routerNode node2"><b>R2</b><small>lo · 2.2.2.2/32</small><i>VyOS · OSPF FULL</i></div>
+        <div className="routerNode node3"><b>R3</b><small>lo · 3.3.3.3/32</small><i>VyOS · OSPF FULL</i></div>
       </div>
+      <div className="agentConsole"><p>$ agent.py</p><span>target → R1</span><span>tool → show ip ospf neighbor</span><span>evidence → 2 adjacencies / FULL</span><strong>answer grounded ✓</strong><small>EVE-NG · AREA 0 · PRIVATE TAILSCALE MGMT</small></div>
       <div className="visualLegend"><span><i className="safeDot" /> allowlisted command</span><span><i className="liveDot" /> live device evidence</span></div>
     </div>
   );
