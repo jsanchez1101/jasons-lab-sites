@@ -8,3 +8,38 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--night);color:var(--ink);font-family:var(--font-plex-sans),sans-serif}
 a{color:inherit;text-decoration:none}
 a:focus-visible{outline:2px solid #ffbd7a;outline-offset:4px}
+
+@view-transition { navigation: auto; }
+
+::view-transition-old(root) {
+  animation: page-out .24s cubic-bezier(.4, 0, 1, 1) both;
+}
+
+::view-transition-new(root) {
+  animation: page-in .46s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+body > main { animation: page-fallback-in .42s cubic-bezier(.16, 1, .3, 1) both; }
+
+@supports (view-transition-name: root) {
+  body > main { animation: none; }
+}
+
+@keyframes page-out {
+  to { opacity: 0; transform: scale(.988); filter: blur(2px); }
+}
+
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(14px) scale(.992); filter: blur(3px); }
+}
+
+@keyframes page-fallback-in {
+  from { opacity: 0; transform: translateY(10px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  body > main,
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation: none; }
+}

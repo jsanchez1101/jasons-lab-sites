@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getProject, projects, type Project } from "../project-data";
+import CaseThemeShell from "./CaseThemeShell";
 import LifLiveTelemetry from "./LifLiveTelemetry";
 
 type ProjectPageProps = { params: Promise<{ slug: string }> };
@@ -72,7 +73,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
   const nextProject = projects[(projectIndex + 1) % projects.length];
 
   return (
-    <main className={`caseMain case-${project.visualization}`}>
+    <CaseThemeShell visualization={project.visualization}>
       <nav className="caseNav" aria-label="Project navigation"><a className="wordmark" href="/">JS<span>/SAFE SPACE</span></a><a href="/#projects">← Back to the room</a></nav>
       <header className="caseHero">
         <div className="caseAmbient" aria-hidden="true" />
@@ -95,6 +96,6 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         <div className="sourceCta"><p>Want the code and full documentation?</p><a href={project.repo}>View source on GitHub <span>↗</span></a></div>
       </section>
       <footer className="caseFooter"><a href="/">Jason&apos;s Safe Space</a><a className="nextProject" href={`/projects/${nextProject.slug}`}><small>NEXT PROJECT</small>{nextProject.title} →</a></footer>
-    </main>
+    </CaseThemeShell>
   );
 }

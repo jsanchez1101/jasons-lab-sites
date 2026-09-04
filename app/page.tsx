@@ -1,36 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { getEasternRoomState, type EasternRoomState } from "./eastern-time";
 import { projects } from "./projects/project-data";
 
-type RoomState = { mode: "day" | "night"; label: string };
-
-function getEasternRoomState(): RoomState {
-  const now = new Date();
-  const parts = new Intl.DateTimeFormat("en-US", {
-    timeZone: "America/New_York",
-    hour: "numeric",
-    minute: "2-digit",
-    hour12: true,
-    weekday: "short",
-  }).formatToParts(now);
-  const hour = Number(parts.find((part) => part.type === "hour")?.value ?? 12);
-  const period = parts.find((part) => part.type === "dayPeriod")?.value ?? "PM";
-  const hour24 = (hour % 12) + (period === "PM" ? 12 : 0);
-  return {
-    mode: hour24 >= 7 && hour24 < 19 ? "day" : "night" as "day" | "night",
-    label: new Intl.DateTimeFormat("en-US", {
-      timeZone: "America/New_York",
-      hour: "numeric",
-      minute: "2-digit",
-      hour12: true,
-      timeZoneName: "short",
-    }).format(now),
-  };
-}
-
 export default function Home() {
-  const [roomState, setRoomState] = useState<RoomState>(getEasternRoomState);
+  const [roomState, setRoomState] = useState<EasternRoomState>(getEasternRoomState);
 
   useEffect(() => {
     const updateRoom = () => setRoomState(getEasternRoomState());
