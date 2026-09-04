@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getProject, projects, type Project } from "../project-data";
+import LifLiveTelemetry from "./LifLiveTelemetry";
 
 type ProjectPageProps = { params: Promise<{ slug: string }> };
 
@@ -12,11 +13,20 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
   const project = getProject((await params).slug);
   if (!project) return {};
   const title = `${project.title} — Jason's Lab`;
+  const images = project.slug === "lif-snake"
+    ? [{
+        url: new URL(
+          "/lif-snake-gameplay.gif",
+          process.env.SITE_ORIGIN ?? "https://jasons-lab.jjsanchez1101.chatgpt.site",
+        ).toString(),
+        alt: "Trained LIF controller playing Snake with live motor telemetry",
+      }]
+    : [];
   return {
     title,
     description: project.summary,
-    openGraph: { title, description: project.summary, type: "article", images: [] },
-    twitter: { card: "summary", title, description: project.summary, images: [] },
+    openGraph: { title, description: project.summary, type: "article", images },
+    twitter: { card: "summary_large_image", title, description: project.summary, images },
   };
 }
 
@@ -49,25 +59,10 @@ function DnsVisualization() {
   );
 }
 
-function LifVisualization() {
-  const voltage = [18, 25, 33, 42, 52, 65, 80, 22, 28, 39, 54, 70, 88, 20, 27, 36, 48, 61, 76, 92, 21, 30, 44, 58];
-  return (
-    <div className="visualStage lifStage" aria-label="Leaky integrate-and-fire voltage trace and winner-take-all motor circuit">
-      <div className="traceHeader"><span>MEMBRANE POTENTIAL</span><b>THRESHOLD −50 mV</b></div>
-      <div className="voltagePlot"><span className="thresholdLine">FIRE</span>{voltage.map((height, index) => <i key={index} style={{ height: `${height}%` }} />)}</div>
-      <div className="circuitFlow">
-        <div className="circuitNode inputNode">SENSORY<small>current</small></div><span>→</span>
-        <div className="circuitNode neuronNode">LIF<small>spikes</small></div><span>→</span>
-        <div className="motorPair"><div className="circuitNode winnerNode">LEFT<small>winner</small></div><b>⊣</b><div className="circuitNode loserNode">RIGHT<small>inhibited</small></div></div>
-      </div>
-    </div>
-  );
-}
-
 function ProjectVisualization({ project }: { project: Project }) {
   if (project.visualization === "network") return <NetworkVisualization />;
   if (project.visualization === "dns") return <DnsVisualization />;
-  return <LifVisualization />;
+  return <div className="visualStage lifStage"><LifLiveTelemetry /></div>;
 }
 
 export default async function ProjectPage({ params }: ProjectPageProps) {

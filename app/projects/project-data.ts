@@ -70,24 +70,24 @@ export const projects: Project[] = [
     slug: "lif-snake",
     eyebrow: "SPIKING NEURAL NETWORKS · PYGAME",
     title: "LIF Snake",
-    result: "From-scratch SNN",
+    result: "0 → 19.52 avg score",
     summary:
-      "A biologically inspired Snake controller built from leaky integrate-and-fire neurons, synapses, recurrent circuits, and winner-take-all motor decisions—without ML frameworks.",
+      "A reward-trained Snake controller built from leaky integrate-and-fire neurons, plastic synapses, and recurrent winner-take-all motor populations—without ML frameworks.",
     repo: "https://github.com/jsanchez1101/LIF_Snake",
-    status: "IN PROGRESS · ACTIVE BUILD",
-    stack: ["Python", "Pygame", "Matplotlib", "LIF neurons", "Synapses"],
+    status: "COMPLETE · REWARD-TRAINED",
+    stack: ["Python", "Pygame", "Matplotlib", "LIF neurons", "R-STDP"],
     problem:
       "Most game agents hide decision-making behind high-level ML libraries. This project asks what a controller looks like when the computation is built at the individual neuron and synapse level.",
     build:
-      "Each neuron accumulates current, leaks toward resting voltage, fires at threshold, resets, and enters a refractory period. Excitatory and inhibitory synapses form recurrent and winner-take-all circuits.",
+      "Eleven state features become sensory spikes. Sixteen heading × food populations feed left, straight, and right LIF motors through reward-modulated synapses; danger channels inhibit unsafe moves and recurrent competition selects one action.",
     proof:
-      "Live voltage traces make the dynamics observable: recurrent neurons reinforce one another, while mutually inhibitory motor neurons produce a categorical left-versus-right decision.",
+      "Across 40 fixed unseen seeds, the trained controller averaged 19.52 ± 9.85 food against an untrained score of zero, reached 45 on its best run, and passed 28 neuron-to-game tests.",
     metrics: [
-      { value: "−65 mV", label: "resting voltage" },
-      { value: "−50 mV", label: "firing threshold" },
-      { value: "2", label: "working circuit demos" },
+      { value: "19.52 ± 9.85", label: "score across 40 seeds" },
+      { value: "48", label: "plastic motor synapses" },
+      { value: "45", label: "best evaluation score" },
     ],
-    notes: ["No neural-network framework", "Recurrent excitation demo", "Winner-take-all motor circuit"],
+    notes: ["Reward-modulated spike-timing plasticity", "Saved weights + fixed-seed evaluation", "28 neuron-to-game tests"],
     visualization: "lif",
   },
 ];
