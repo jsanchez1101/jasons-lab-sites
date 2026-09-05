@@ -253,7 +253,7 @@
   .room { inset: 0; border-radius: 0; border-inline: 0; }
   .roomNav { left: 5%; right: 5%; top: 3.5%; }.navLinks { gap: 13px; }.navLinks a { font-size: 9px; }.wordmark { font-size: 12px; }
   .safeSpaceCopy { left: 6%; top: 11%; width: 88%; }.safeSpaceCopy h1 { font-size: clamp(50px,14vw,60px); }.safeSpaceCopy .intro { width: 92%; font-size: 14px; }
-  .poster { display: none; }.shelf { top: 40%; left: 47%; width: 30%; }.window { top: 42%; width: 37%; height: 19%; }.desk { width: 68%; left: 15%; bottom: 13%; }.lamp { left: 24%; bottom: 27%; }.rack { left: 3%; bottom: 7%; width: 17%; }.rug { left: 22%; width: 60%; }
+  .poster,.lamp { display: none; }.shelf { top: 40%; left: 47%; width: 30%; }.window { top: 42%; width: 37%; height: 19%; }.desk { width: 68%; left: 15%; bottom: 13%; }.rack { left: 3%; bottom: 7%; width: 17%; }.rug { left: 22%; width: 60%; }
   .rack { width: 21%; }.rackProject { gap: 4px; padding-inline: 3px; font-size: 5px; letter-spacing: 0; }.rackProject small { display: none; }.rackProject b { width: 4px; height: 4px; }
   .hotspot small { font-size: 9px; }.roomStatus { left: 5%; right: 5%; bottom: 2.5%; font-size: 10px; }.roomStatus p:last-child { display: none; }
   .projectsSection,.aboutSection { padding: 76px 18px; }.projectCard { min-height: 350px; padding: 22px; }
