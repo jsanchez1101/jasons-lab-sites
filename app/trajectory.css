@@ -1,7 +1,6 @@
 .trajectoryMain { min-height: 100vh; color: #efe8da; background: #081125; }
 .trajectoryNav { display: flex; align-items: center; justify-content: space-between; padding: 25px clamp(22px,5vw,76px); border-bottom: 1px solid rgba(239,232,218,.14); font: 600 10px/1 var(--font-plex-mono),monospace; letter-spacing: .08em; text-transform: uppercase; }
-.trajectoryNav > a:last-child { color: #97a4b9; transition: color .22s ease; }
-.trajectoryNav > a:last-child:hover,.trajectoryNav > a:last-child:focus-visible { color: #ffbd7a; }
+.trajectoryNav > a:last-child { color: #97a4b9; }
 .trajectoryHero { padding: clamp(78px,10vw,142px) clamp(22px,7vw,120px) 96px; background: radial-gradient(circle at 82% 20%,rgba(60,103,190,.3),transparent 31%),linear-gradient(145deg,#102553,#081125 66%); }
 .trajectoryHero > p:first-child,.trajectoryMethod > p,.explorerHeading p,.runCard span,.failureAnalysis span,.trajectoryProvenance > div > p { margin: 0; color: #ffbd7a; font: 600 9px/1 var(--font-plex-mono),monospace; letter-spacing: .12em; }
 .trajectoryHero h1 { max-width: 1100px; margin: 34px 0; font: 500 clamp(52px,7.8vw,112px)/.88 var(--font-display),serif; letter-spacing: -.04em; }
@@ -43,19 +42,19 @@
 .topologyDimmed { opacity: .16; }.topologyHighlighted { opacity: 1; filter: drop-shadow(0 0 7px rgba(255,189,122,.4)); }
 .overviewMatrix { display: grid; grid-template-columns: repeat(4,1fr); gap: 8px; padding: 18px 20px; }
 .overviewMatrix button { min-height: 144px; display: flex; flex-direction: column; padding: 13px; border: 1px solid #26344c; border-radius: 9px; color: #d6d8de; background: #0f1727; cursor: pointer; text-align: left; transition: border-color .18s ease,opacity .18s ease,transform .18s ease; }
-.overviewMatrix button:hover,.overviewMatrix button:focus-visible,.overviewMatrix button.selected { border-color: #4da6f0; transform: translateY(-1px); }.overviewMatrix button:focus-visible { outline: 1px solid #ffbd7a; outline-offset: 2px; }.overviewMatrix button > span { display: flex; justify-content: space-between; color: #7d879a; font: 600 8px/1 var(--font-plex-mono),monospace; }.overviewMatrix button > span i,.stableKey,.mixedKey,.failKey { width: 6px; height: 6px; border-radius: 50%; background: #34d399; }.mixedKey { background: #f2a93b; }.failKey { background: #ff5265; }
+.overviewMatrix button:hover,.overviewMatrix button.selected { border-color: #4da6f0; transform: translateY(-1px); }.overviewMatrix button > span { display: flex; justify-content: space-between; color: #7d879a; font: 600 8px/1 var(--font-plex-mono),monospace; }.overviewMatrix button > span i,.stableKey,.mixedKey,.failKey { width: 6px; height: 6px; border-radius: 50%; background: #34d399; }.mixedKey { background: #f2a93b; }.failKey { background: #ff5265; }
 .overviewMatrix button > b { flex: 1; margin-top: 10px; font-size: 10px; font-weight: 600; line-height: 1.35; }.overviewMatrix button > em { display: flex; gap: 2px; height: 12px; margin-top: 10px; }.overviewMatrix button > em i { flex: 1; height: 100%; background: #34d399; }.overviewMatrix button > em i.failSegment { background: #ff5265; }.overviewMatrix button > small { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; color: #59667b; font: 600 7px/1 var(--font-plex-mono),monospace; text-transform: uppercase; }.overviewMatrix button > small strong { color: #34d399; font-size: 10px; }.overviewMatrix button.zero > small strong { color: #ff5265; }
 .difficultyBreakdown { display: grid; grid-template-columns: repeat(3,1fr); margin: 0 20px 20px; border-top: 1px solid #27354c; }.difficultyBreakdown div { padding-top: 18px; text-align: center; }.difficultyBreakdown strong { display: block; color: #62aef4; font: 600 19px/1 var(--font-plex-mono),monospace; }.difficultyBreakdown div:nth-child(2) strong { color: #a77af1; }.difficultyBreakdown div:nth-child(3) strong { color: #44b8ae; }.difficultyBreakdown span { display: block; margin-top: 8px; color: #5e6a80; font: 600 7px/1 var(--font-plex-mono),monospace; text-transform: uppercase; }
 .explorerHeading { display: flex; align-items: end; justify-content: space-between; gap: 28px; }
 .explorerHeading h2 { margin: 18px 0 0; font: 500 clamp(42px,5vw,72px)/.95 var(--font-display),serif; }
 .explorerHeading button { padding: 13px 0; border: 0; border-bottom: 1px solid #a95a35; color: #ffbd7a; background: transparent; cursor: pointer; font: 600 9px/1 var(--font-plex-mono),monospace; letter-spacing: .07em; text-transform: uppercase; }
 .taskRail { display: grid; grid-template-columns: repeat(12,1fr); gap: 5px; margin: 46px 0 18px; }
-.taskRail button { position: relative; overflow: hidden; padding: 13px 9px 17px; border: 1px solid #33425e; color: #7f8da5; background: #111d35; cursor: pointer; text-align: left; transition: color .2s ease,border-color .2s ease,background-color .2s ease,transform .2s ease; }
+.taskRail button { position: relative; overflow: hidden; padding: 13px 9px 17px; border: 1px solid #33425e; color: #7f8da5; background: #111d35; cursor: pointer; text-align: left; }
 .taskRail button span,.taskRail button b { display: block; }
 .taskRail button span { font: 600 8px/1 var(--font-plex-mono),monospace; }
 .taskRail button b { margin-top: 8px; color: #c4cad4; font: 500 15px/1 var(--font-display),serif; }
 .taskRail button i { position: absolute; left: 0; bottom: 0; height: 3px; background: #8fd4ad; }
-.taskRail button:hover,.taskRail button:focus-visible { border-color: #667b9f; color: #d5dce7; background: #16233d; transform: translateY(-1px); }.taskRail button:focus-visible { outline: 1px solid #ffbd7a; outline-offset: 2px; }.taskRail button.active { border-color: #ffbd7a; color: #ffbd7a; background: #172542; }
+.taskRail button.active { border-color: #ffbd7a; color: #ffbd7a; background: #172542; }
 .taskRail button.zero i { width: 100% !important; background: #bb664c; }
 .runCard { border: 1px solid #3a4964; background: #091326; box-shadow: 0 30px 70px rgba(0,0,0,.24); }
 .runLoading { padding: 70px 30px; border: 1px solid #3a4964; color: #8e9ab0; background: #091326; text-align: center; font: 600 9px/1 var(--font-plex-mono),monospace; letter-spacing: .08em; text-transform: uppercase; }
@@ -65,10 +64,10 @@
 .runCard > header > strong.zeroRate { color: #e98567; }
 .runCard > header > strong small { display: block; margin-top: 7px; color: #76849c; font: 600 7px/1 var(--font-plex-mono),monospace; letter-spacing: .08em; }
 .attemptRail { display: flex; gap: 7px; padding: 18px 32px; border-bottom: 1px solid #2d3a53; }
-.attemptRail button { width: 31px; height: 31px; border: 1px solid #34425a; color: #8490a4; background: transparent; cursor: pointer; font: 600 8px/1 var(--font-plex-mono),monospace; transition: color .2s ease,border-color .2s ease,background-color .2s ease; }
+.attemptRail button { width: 31px; height: 31px; border: 1px solid #34425a; color: #8490a4; background: transparent; cursor: pointer; font: 600 8px/1 var(--font-plex-mono),monospace; }
 .attemptRail button.pass::after,.attemptRail button.fail::after { content: ""; display: block; width: 4px; height: 4px; margin: 4px auto 0; border-radius: 50%; background: #8fd4ad; }
 .attemptRail button.fail::after { background: #dd7558; }
-.attemptRail button:hover,.attemptRail button:focus-visible { border-color: #7184a6; color: #e1e5ec; }.attemptRail button:focus-visible { outline: 1px solid #ffbd7a; outline-offset: 2px; }.attemptRail button.active { border-color: #ffbd7a; color: #ffbd7a; background: #1c2a45; }
+.attemptRail button.active { border-color: #ffbd7a; color: #ffbd7a; background: #1c2a45; }
 .runFlow { display: grid; grid-template-columns: minmax(190px,.65fr) minmax(0,1.45fr) minmax(250px,.9fr); }
 .runFlow > section { min-width: 0; padding: 30px 32px 36px; border-right: 1px solid #2d3a53; }
 .runFlow > section:last-child { border-right: 0; }
