@@ -49,11 +49,12 @@ export default function Home() {
               <div className="keyboard" /><div className="wifiRouter"><i /></div><div className="deskTop" /><div className="drawer" />
             </div>
             <div className="lamp" aria-hidden="true"><span /><i /></div>
-            <div className="rack" aria-hidden="true"><i><b /></i><i><b /></i><i><b /></i></div>
+            <nav className="rack" aria-label="Projects in Jason's lab">
+              <a className="rackProject" href="/projects/netops-agent" aria-label="Open the Homelab NetOps Agent case study"><span><small>01</small> NETOPS AGENT</span><b aria-hidden="true" /></a>
+              <a className="rackProject" href="/projects/dns-exfiltration" aria-label="Open the DNS Exfiltration Detector case study"><span><small>02</small> DNS DETECTOR</span><b aria-hidden="true" /></a>
+              <a className="rackProject" href="/projects/lif-snake" aria-label="Open the LIF Snake case study"><span><small>03</small> LIF SNAKE</span><b aria-hidden="true" /></a>
+            </nav>
             <div className="rug" aria-hidden="true" />
-            <a className="hotspot hNetops" href="/projects/netops-agent" aria-label="Open the Homelab NetOps Agent case study"><span className="pulse" aria-hidden="true" /><b>01</b><small>NETOPS AGENT</small></a>
-            <a className="hotspot hDns" href="/projects/dns-exfiltration" aria-label="Open the DNS Exfiltration Detector case study"><span className="pulse" aria-hidden="true" /><b>02</b><small>DNS DETECTOR</small></a>
-            <a className="hotspot hLif" href="/projects/lif-snake" aria-label="Open the LIF Snake case study"><span className="pulse" aria-hidden="true" /><b>03</b><small>LIF SNAKE</small></a>
             <div className="roomStatus">
               <p><span className="online" /> AVAILABLE FOR JUNIOR ROLES</p>
               <p suppressHydrationWarning><span className="timeDot" /> {roomState.label} · {roomState.mode.toUpperCase()} LIGHTING</p>
