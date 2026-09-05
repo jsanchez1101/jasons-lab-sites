@@ -31,7 +31,7 @@ export default function Home() {
             <div className="safeSpaceCopy">
               <p className="kicker"><span /> NEW JERSEY · PERSONAL LAB</p>
               <h1>Jason&apos;s <em>safe space.</em></h1>
-              <p className="intro">Where networks, machine learning, and strange little experiments come alive. Pick an object and explore what I&apos;ve built.</p>
+              <p className="intro">Where networks, machine learning, and strange little experiments come alive. Open a rack unit to explore what I&apos;ve built.</p>
             </div>
             <div className="window" aria-hidden="true"><span className="sun" /><span className="moon" /><span className="star s1" /><span className="star s2" /><span className="star s3" /><i /><i /></div>
             <div className="poster topologyPrint" aria-hidden="true">
@@ -40,12 +40,20 @@ export default function Home() {
                 <circle cx="24" cy="21" r="5" /><circle cx="76" cy="25" r="5" /><circle cx="51" cy="62" r="5" />
                 <text x="15" y="12">R1</text><text x="77" y="16">R2</text><text x="53" y="76">R3</text>
               </svg>
-              <small>home network / 03</small>
+              <small>OSPF lab / area 0</small>
             </div>
             <div className="shelf" aria-hidden="true"><span className="books"><i /><i /><i /><i /><i /></span></div>
             <div className="desk" aria-hidden="true">
-              <div className="monitor monitorOne"><span>R1 ─ R2</span><small>╲ │ ╱<br /> R3</small></div>
-              <div className="monitor monitorTwo"><span>$ agent.py</span><small>show ip ospf<br /><b>2 neighbors</b></small></div>
+              <div className="monitor monitorOne">
+                <span className="monitorTitle"><i /> EVE-NG / AREA 0</span>
+                <svg className="miniTopology" viewBox="0 0 120 62" role="presentation">
+                  <path d="M24 17 L96 17 L60 50 Z" />
+                  <circle cx="24" cy="17" r="9" /><circle cx="96" cy="17" r="9" /><circle cx="60" cy="50" r="9" />
+                  <text x="24" y="20">R1</text><text x="96" y="20">R2</text><text x="60" y="53">R3</text>
+                </svg>
+                <small className="adjacencyStatus"><b>3/3</b> ADJACENCIES FULL</small>
+              </div>
+              <div className="monitor monitorTwo"><span>$ agent.py</span><small>show ip ospf neighbor<br /><b>2 neighbors</b></small></div>
               <div className="keyboard" /><div className="wifiRouter"><i /></div><div className="deskTop" /><div className="drawer" />
             </div>
             <div className="lamp" aria-hidden="true"><span /><i /></div>
@@ -60,7 +68,7 @@ export default function Home() {
               <p suppressHydrationWarning><span className="timeDot" /> {roomState.label} · {roomState.mode.toUpperCase()} LIGHTING</p>
             </div>
           </div>
-          <p className="roomHint"><span>●</span> The room follows Eastern Time · select a glowing object</p>
+          <p className="roomHint"><span>●</span> Eastern Time lighting · project rack is live</p>
         </div>
       </section>
       <section className="projectsSection" id="projects">
