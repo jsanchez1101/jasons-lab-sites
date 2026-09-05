@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "./home.css";
 @import "./case-studies.css";
+@import "./trajectory.css";
 
 :root{--ink:#ece9df;--muted:#a6a69f;--night:#080d16;--cyan:#61e6d2;--amber:#ffbb63;--line:rgba(236,233,223,.14);--font-plex-sans:"Avenir Next",Avenir,"Segoe UI",sans-serif;--font-plex-mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--font-display:"Iowan Old Style","Palatino Linotype",Georgia,serif}
 *{box-sizing:border-box}

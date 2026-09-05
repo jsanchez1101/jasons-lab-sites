@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { getProject, projects, type Project } from "../project-data";
 import CaseThemeShell from "./CaseThemeShell";
 import LifLiveTelemetry from "./LifLiveTelemetry";
+import TrajectoryExplorer from "../netops-agent/trajectories/TrajectoryExplorer";
+import trajectorySummary from "../../../public/data/netops-summary.json";
 
 type ProjectPageProps = { params: Promise<{ slug: string }> };
 
@@ -88,10 +90,26 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
         <h1>{project.title}</h1><div className="caseResult"><small>MEASURED RESULT</small><strong>{project.result}</strong></div><p className="caseSummary">{project.summary}</p>
         <div className="stackRow">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
       </header>
-      <section className="visualSection">
+      {project.slug === "netops-agent" ? (
+        <>
+          <TrajectoryExplorer summary={trajectorySummary.tasks} />
+          <section className="evaluationCode">
+            <div><p>EVALUATOR CODE / FROZEN LOGIC</p><h2>The answer alone is not enough.</h2><p>A run passes only when the response is correct and the recorded live-device evidence satisfies the task-specific rule.</p></div>
+            <pre><code>{`def evaluate(task, result):
+    answer = result.get("answer")
+    if is_abstention(answer):
+        return False, "abstained"
+    if not check(answer, task["check"], task["expect"]):
+        return False, "wrong_answer"
+    if not check_evidence(result.get("messages", []), task.get("evidence")):
+        return False, "missing_or_invalid_evidence"
+    return True, None`}</code></pre>
+          </section>
+        </>
+      ) : <section className="visualSection">
         <div className="visualLabel"><span>SYSTEM VIEW / 01</span><p>A visual explanation of the system&apos;s core behavior.</p></div>
         <ProjectVisualization project={project} />
-      </section>
+      </section>}
       <section className="caseMetrics">{project.metrics.map((metric) => <div key={metric.label}><strong>{metric.value}</strong><span>{metric.label}</span></div>)}</section>
       <section className="caseNarrative">
         <article><span>01 / PROBLEM</span><h2>What had to change.</h2><p>{project.problem}</p></article>
@@ -100,7 +118,10 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
       </section>
       <section className="sourceSection">
         <div><p>IMPLEMENTATION NOTES</p><ul>{project.notes.map((note) => <li key={note}>{note}</li>)}</ul></div>
-        <div className="sourceCta"><p>Want the code and full documentation?</p><a href={project.repo}>View source on GitHub <span>↗</span></a></div>
+        <div className="sourceCta">
+          {project.slug === "netops-agent" && <a className="evidenceCta" href="#evaluation">Inspect the frozen benchmark <span>↑</span></a>}
+          <p>Want the code and full documentation?</p><a href={project.repo}>View source on GitHub <span>↗</span></a>
+        </div>
       </section>
       <footer className="caseFooter"><a href="/">Jason&apos;s Safe Space</a><a className="nextProject" href={`/projects/${nextProject.slug}`}><small>NEXT PROJECT</small>{nextProject.title} →</a></footer>
     </CaseThemeShell>

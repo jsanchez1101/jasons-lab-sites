@@ -1,0 +1,143 @@
+{
+  "benchmark": {
+    "version": "eval-v1",
+    "model": "qwen2.5-vyos:latest",
+    "evaluation_date": "2026-08-18",
+    "passes": 79,
+    "attempts": 120,
+    "mean_score": 7.9,
+    "runs_per_task": 10,
+    "stdev": 0.32,
+    "distribution": {
+      "strong_tasks": 8,
+      "never_passing_tasks": 4
+    },
+    "source_hashes": {
+      "tasks_sha256": "d06b0c343ba9b6ffcfe8b2f200306bcbf322f83baf01cb40f5bda1cc311e0877",
+      "trajectories_sha256": "d1c8cdbcd759efc47651e3331aa991c46156cc6417b38c2d4f2b600f69e6865d",
+      "evaluation_sha256": "880f4d72fb11c778902fafd60832fbede85de0cf070414795b6526fc6df21d39"
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "t01",
+      "difficulty": "easy",
+      "prompt": "How many OSPF neighbors does R1 have?",
+      "stats": {
+        "passes": 10,
+        "attempts": 10,
+        "pass_rate": 1
+      }
+    },
+    {
+      "task_id": "t02",
+      "difficulty": "easy",
+      "prompt": "What VyOS version is R2 running? Give the version string.",
+      "stats": {
+        "passes": 10,
+        "attempts": 10,
+        "pass_rate": 1
+      }
+    },
+    {
+      "task_id": "t03",
+      "difficulty": "easy",
+      "prompt": "Is interface eth1 on R1 up or down?",
+      "stats": {
+        "passes": 9,
+        "attempts": 10,
+        "pass_rate": 0.9
+      }
+    },
+    {
+      "task_id": "t04",
+      "difficulty": "easy",
+      "prompt": "What is R3's OSPF router ID?",
+      "stats": {
+        "passes": 10,
+        "attempts": 10,
+        "pass_rate": 1
+      }
+    },
+    {
+      "task_id": "t05",
+      "difficulty": "medium",
+      "prompt": "What routing protocol is running on R1, and what router ID is it using?",
+      "stats": {
+        "passes": 10,
+        "attempts": 10,
+        "pass_rate": 1
+      }
+    },
+    {
+      "task_id": "t06",
+      "difficulty": "medium",
+      "prompt": "Which router is the OSPF DR on the link between R1 and R2? Name the device.",
+      "stats": {
+        "passes": 0,
+        "attempts": 10,
+        "pass_rate": 0
+      }
+    },
+    {
+      "task_id": "t07",
+      "difficulty": "medium",
+      "prompt": "How many routes did R2 learn from OSPF neighbors? Count only routes with a next-hop via another router, not directly connected ones. Give just the count.",
+      "stats": {
+        "passes": 10,
+        "attempts": 10,
+        "pass_rate": 1
+      }
+    },
+    {
+      "task_id": "t08",
+      "difficulty": "medium",
+      "prompt": "What is the IP address of R3's interface that connects to R2?",
+      "stats": {
+        "passes": 10,
+        "attempts": 10,
+        "pass_rate": 1
+      }
+    },
+    {
+      "task_id": "t09",
+      "difficulty": "hard",
+      "prompt": "Can R1 reach R2's loopback 10.50.0.2 according to its routing table? Answer yes or no, and name the next-hop IP.",
+      "stats": {
+        "passes": 10,
+        "attempts": 10,
+        "pass_rate": 1
+      }
+    },
+    {
+      "task_id": "t10",
+      "difficulty": "hard",
+      "prompt": "Do the OSPF hello and dead timers on the R1-R2 link match between the two routers? Answer 'match' or 'mismatch' and give the values.",
+      "stats": {
+        "passes": 0,
+        "attempts": 10,
+        "pass_rate": 0
+      }
+    },
+    {
+      "task_id": "t11",
+      "difficulty": "hard",
+      "prompt": "If the link between R1 and R2 went down, would R1 still have a path to 10.50.0.2? Answer yes or no and explain via which router.",
+      "stats": {
+        "passes": 0,
+        "attempts": 10,
+        "pass_rate": 0
+      }
+    },
+    {
+      "task_id": "t12",
+      "difficulty": "hard",
+      "prompt": "List the router IDs of all OSPF routers in area 0. Give all three.",
+      "stats": {
+        "passes": 0,
+        "attempts": 10,
+        "pass_rate": 0
+      }
+    }
+  ]
+}
