@@ -5,8 +5,10 @@ import { useEffect, useMemo, useState } from "react";
 type Command = { call_id: string; tool: string; arguments: { device?: string; command?: string }; raw_output: string };
 type Run = { run_id: string; iterations: number; commands: Command[]; final_answer: string | null; grader: { passed: boolean; reason_code: string; source: string } };
 type Task = { task_id: string; difficulty: string; prompt: string; stats: { passes: number; attempts: number; pass_rate: number }; runs: Run[] };
-type ExportData = { tasks: Task[] };
+type Benchmark = { passes: number; attempts: number; mean_score: number; runs_per_task: number; stdev: number };
+type ExportData = { benchmark: Benchmark; tasks: Task[] };
 type TaskSummary = Omit<Task, "runs">;
+type SummaryData = { benchmark: Benchmark; tasks: TaskSummary[] };
 type TopologyType = "node" | "interface" | "link" | "path" | "area";
 type Learning = { expected: string; concept: string; reading: string; trap: string; takeaway: string };
 
@@ -116,7 +118,7 @@ function labelReason(reason: string) {
   return reason.replaceAll("_", " ");
 }
 
-export default function TrajectoryExplorer({ summary }: { summary: TaskSummary[] }) {
+export default function TrajectoryExplorer({ summary }: { summary: SummaryData }) {
   const [data, setData] = useState<ExportData | null>(null);
   const [loadError, setLoadError] = useState(false);
   const [taskId, setTaskId] = useState("t01");
@@ -133,7 +135,9 @@ export default function TrajectoryExplorer({ summary }: { summary: TaskSummary[]
       .catch(() => setLoadError(true));
   }, []);
 
-  const tasks = data?.tasks ?? summary.map((item) => ({ ...item, runs: [] }));
+  const tasks = data?.tasks ?? summary.tasks.map((item) => ({ ...item, runs: [] }));
+  const benchmark = data?.benchmark ?? summary.benchmark;
+  const meanPassRate = Math.round((benchmark.passes / benchmark.attempts) * 100);
   const task = useMemo(() => tasks.find((item) => item.task_id === taskId) ?? tasks[0], [tasks, taskId]);
   const run = task.runs[Math.min(attempt, task.runs.length - 1)];
   const learning = learningByTask[task.task_id];
@@ -162,9 +166,9 @@ export default function TrajectoryExplorer({ summary }: { summary: TaskSummary[]
     <section className="explorerSection" id="evaluation" aria-labelledby="explorer-title">
       <div className="legacyDashboard" aria-label="NetOps benchmark overview">
         <div className="dashboardMetrics">
-          <div><strong>7.9</strong><span>Mean score</span><small>/ 12 tasks</small></div>
-          <div><strong>0.32</strong><span>Std dev</span><small>σ across runs</small></div>
-          <div><strong>66%</strong><span>Mean pass rate</span><small>10 runs</small></div>
+          <div><strong>{benchmark.mean_score}</strong><span>Mean score</span><small>/ {tasks.length} tasks</small></div>
+          <div><strong>{benchmark.stdev}</strong><span>Std dev</span><small>σ across runs</small></div>
+          <div><strong>{meanPassRate}%</strong><span>Mean pass rate</span><small>{benchmark.runs_per_task} runs</small></div>
           <div><strong className="protocolMetric">OSPF</strong><span>Protocol</span><small>Area 0 · Triangle</small></div>
         </div>
         <div className="dashboardGrid">

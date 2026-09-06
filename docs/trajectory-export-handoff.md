@@ -60,4 +60,4 @@ npm run export:trajectories -- \
   --output=public/data/netops-trajectories.json
 ```
 
-The build fails on an unmatched or drifted prompt, a missing frozen grader verdict, an incorrect per-task attempt/pass count, a headline other than the aggregate-derived score, fixture data, or any surviving Tailscale CGNAT address. Verdicts and machine reason codes come from the frozen evaluator; the exporter does not substitute the obsolete substring grader.
+The build fails on an unmatched or drifted prompt, a missing frozen grader verdict, an incorrect per-task attempt/pass count, a headline other than the aggregate-derived score, fixture data, or any surviving Tailscale CGNAT address. Verdicts and machine reason codes come from stored frozen-evaluator records; the exporter verifies their counts and prompt lineage but does not rerun the graders. The exporter does not substitute the obsolete substring grader.

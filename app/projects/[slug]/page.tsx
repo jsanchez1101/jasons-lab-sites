@@ -46,7 +46,7 @@ function NetworkVisualization() {
         <span className="subnetLabel subnet13">eth2 · 10.0.13.0/30 · eth2</span>
         <span className="subnetLabel subnet23">eth2 · 10.0.23.0/30 · eth1</span>
         <div className="routerNode node1"><b>R1</b><small>lo · 1.1.1.1/32</small><i>VyOS · OSPF FULL</i></div>
-        <div className="routerNode node2"><b>R2</b><small>lo · 2.2.2.2/32</small><i>VyOS · OSPF FULL</i></div>
+        <div className="routerNode node2"><b>R2</b><small>lo · 10.50.0.2/32</small><i>VyOS · OSPF FULL</i></div>
         <div className="routerNode node3"><b>R3</b><small>lo · 3.3.3.3/32</small><i>VyOS · OSPF FULL</i></div>
       </div>
       <div className="agentConsole"><p>$ agent.py</p><span>target → R1</span><span>tool → show ip ospf neighbor</span><span>evidence → 2 adjacencies / FULL</span><strong>answer grounded ✓</strong><small>EVE-NG · AREA 0 · PRIVATE TAILSCALE MGMT</small></div>
@@ -92,7 +92,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
       </header>
       {project.slug === "netops-agent" ? (
         <>
-          <TrajectoryExplorer summary={trajectorySummary.tasks} />
+          <TrajectoryExplorer summary={trajectorySummary} />
           <section className="evaluationCode">
             <div><p>EVALUATOR CODE / FROZEN LOGIC</p><h2>The answer alone is not enough.</h2><p>A run passes only when the response is correct and the recorded live-device evidence satisfies the task-specific rule.</p></div>
             <pre><code>{`def evaluate(task, result):

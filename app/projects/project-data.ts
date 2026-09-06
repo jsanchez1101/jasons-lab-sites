@@ -1,3 +1,5 @@
+import trajectorySummary from "../../public/data/netops-summary.json";
+
 export type ProjectSlug = "netops-agent" | "dns-exfiltration" | "lif-snake";
 
 export type Project = {
@@ -17,12 +19,15 @@ export type Project = {
   visualization: "network" | "dns" | "lif";
 };
 
+const netopsBenchmark = trajectorySummary.benchmark;
+const netopsScore = `${netopsBenchmark.mean_score} ± ${netopsBenchmark.stdev}`;
+
 export const projects: Project[] = [
   {
     slug: "netops-agent",
     eyebrow: "LOCAL LLM · NETWORK AUTOMATION",
     title: "Homelab NetOps Agent",
-    result: "7.1 → 7.9 / 12",
+    result: `7.1 → ${netopsBenchmark.mean_score} / ${trajectorySummary.tasks.length}`,
     summary:
       "A framework-free Qwen2.5-3B agent that selects allowlisted VyOS commands, queries a live three-router OSPF lab, and answers from device evidence.",
     repo: "https://github.com/jsanchez1101/Homelab-netops-agent",
@@ -37,7 +42,7 @@ export const projects: Project[] = [
     metrics: [
       { value: "3", label: "VyOS routers" },
       { value: "59", label: "sanitized trajectories" },
-      { value: "7.9 ± 0.32", label: "fine-tuned score / 12" },
+      { value: netopsScore, label: `fine-tuned score / ${trajectorySummary.tasks.length}` },
     ],
     notes: ["Code-level command allowlist", "Frozen graders and repeated runs", "LoRA fine-tune + Q4_K_M export"],
     visualization: "network",

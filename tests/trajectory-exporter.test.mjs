@@ -32,6 +32,7 @@ test("exports reconstructed runs and validates headline", () => {
   const artifact = buildExport({ tasks, trajectories, evaluation });
   assert.equal(artifact.tasks[0].runs[0].commands[0].raw_output, "Neighbor count is 2");
   assert.equal(artifact.tasks[0].stats.pass_rate, 1);
+  assert.equal(artifact.tasks[0].runs[0].grader.source, "stored_frozen_verdict");
 });
 
 test("fails on aggregate drift, unmatched prompts, leaked CGNAT, and fixture publication", () => {

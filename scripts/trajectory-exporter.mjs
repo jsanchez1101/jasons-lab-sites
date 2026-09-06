@@ -133,7 +133,7 @@ export function buildExport({ tasks, trajectories, evaluation, failureAnalysis =
       expected: task.expect,
       passed: record.success,
       reason_code: record.failure_reason ?? (record.success ? "passed" : "reason_unavailable"),
-      source: "frozen_evaluation",
+      source: "stored_frozen_verdict",
     };
     grouped.get(task.id).push({
       run_id: record.id,

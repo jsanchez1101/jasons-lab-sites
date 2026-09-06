@@ -54,7 +54,7 @@
             "expected": "(?i)^\\s*(?:r1\\s+has\\s+)?2\\s+(?:ospf\\s+)?neighbors?\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -78,7 +78,7 @@
             "expected": "(?i)^\\s*(?:r1\\s+has\\s+)?2\\s+(?:ospf\\s+)?neighbors?\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -102,7 +102,7 @@
             "expected": "(?i)^\\s*(?:r1\\s+has\\s+)?2\\s+(?:ospf\\s+)?neighbors?\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -126,7 +126,7 @@
             "expected": "(?i)^\\s*(?:r1\\s+has\\s+)?2\\s+(?:ospf\\s+)?neighbors?\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -150,7 +150,7 @@
             "expected": "(?i)^\\s*(?:r1\\s+has\\s+)?2\\s+(?:ospf\\s+)?neighbors?\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -174,7 +174,7 @@
             "expected": "(?i)^\\s*(?:r1\\s+has\\s+)?2\\s+(?:ospf\\s+)?neighbors?\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -198,7 +198,7 @@
             "expected": "(?i)^\\s*(?:r1\\s+has\\s+)?2\\s+(?:ospf\\s+)?neighbors?\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -222,7 +222,7 @@
             "expected": "(?i)^\\s*(?:r1\\s+has\\s+)?2\\s+(?:ospf\\s+)?neighbors?\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -246,7 +246,7 @@
             "expected": "(?i)^\\s*(?:r1\\s+has\\s+)?2\\s+(?:ospf\\s+)?neighbors?\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -270,7 +270,7 @@
             "expected": "(?i)^\\s*(?:r1\\s+has\\s+)?2\\s+(?:ospf\\s+)?neighbors?\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
@@ -308,7 +308,7 @@
             "expected": "(?i)^.*\\b2026\\.06\\.10-0053-rolling\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -332,7 +332,7 @@
             "expected": "(?i)^.*\\b2026\\.06\\.10-0053-rolling\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -356,7 +356,7 @@
             "expected": "(?i)^.*\\b2026\\.06\\.10-0053-rolling\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -380,7 +380,7 @@
             "expected": "(?i)^.*\\b2026\\.06\\.10-0053-rolling\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -404,7 +404,7 @@
             "expected": "(?i)^.*\\b2026\\.06\\.10-0053-rolling\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -428,7 +428,7 @@
             "expected": "(?i)^.*\\b2026\\.06\\.10-0053-rolling\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -452,7 +452,7 @@
             "expected": "(?i)^.*\\b2026\\.06\\.10-0053-rolling\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -476,7 +476,7 @@
             "expected": "(?i)^.*\\b2026\\.06\\.10-0053-rolling\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -500,7 +500,7 @@
             "expected": "(?i)^.*\\b2026\\.06\\.10-0053-rolling\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -524,7 +524,7 @@
             "expected": "(?i)^.*\\b2026\\.06\\.10-0053-rolling\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
@@ -562,7 +562,7 @@
             "expected": "(?i)^\\s*(?:(?:interface\\s+)?eth1\\s+on\\s+r1|r1(?:'s)?\\s+(?:interface\\s+)?eth1|(?:interface\\s+)?eth1)\\s+is\\s+up\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -586,7 +586,7 @@
             "expected": "(?i)^\\s*(?:(?:interface\\s+)?eth1\\s+on\\s+r1|r1(?:'s)?\\s+(?:interface\\s+)?eth1|(?:interface\\s+)?eth1)\\s+is\\s+up\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -610,7 +610,7 @@
             "expected": "(?i)^\\s*(?:(?:interface\\s+)?eth1\\s+on\\s+r1|r1(?:'s)?\\s+(?:interface\\s+)?eth1|(?:interface\\s+)?eth1)\\s+is\\s+up\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -634,7 +634,7 @@
             "expected": "(?i)^\\s*(?:(?:interface\\s+)?eth1\\s+on\\s+r1|r1(?:'s)?\\s+(?:interface\\s+)?eth1|(?:interface\\s+)?eth1)\\s+is\\s+up\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -658,7 +658,7 @@
             "expected": "(?i)^\\s*(?:(?:interface\\s+)?eth1\\s+on\\s+r1|r1(?:'s)?\\s+(?:interface\\s+)?eth1|(?:interface\\s+)?eth1)\\s+is\\s+up\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -682,7 +682,7 @@
             "expected": "(?i)^\\s*(?:(?:interface\\s+)?eth1\\s+on\\s+r1|r1(?:'s)?\\s+(?:interface\\s+)?eth1|(?:interface\\s+)?eth1)\\s+is\\s+up\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -706,7 +706,7 @@
             "expected": "(?i)^\\s*(?:(?:interface\\s+)?eth1\\s+on\\s+r1|r1(?:'s)?\\s+(?:interface\\s+)?eth1|(?:interface\\s+)?eth1)\\s+is\\s+up\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -730,7 +730,7 @@
             "expected": "(?i)^\\s*(?:(?:interface\\s+)?eth1\\s+on\\s+r1|r1(?:'s)?\\s+(?:interface\\s+)?eth1|(?:interface\\s+)?eth1)\\s+is\\s+up\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -754,7 +754,7 @@
             "expected": "(?i)^\\s*(?:(?:interface\\s+)?eth1\\s+on\\s+r1|r1(?:'s)?\\s+(?:interface\\s+)?eth1|(?:interface\\s+)?eth1)\\s+is\\s+up\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -778,7 +778,7 @@
             "expected": "(?i)^\\s*(?:(?:interface\\s+)?eth1\\s+on\\s+r1|r1(?:'s)?\\s+(?:interface\\s+)?eth1|(?:interface\\s+)?eth1)\\s+is\\s+up\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
@@ -816,7 +816,7 @@
             "expected": "(?i)^.*\\b3\\.3\\.3\\.3\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -840,7 +840,7 @@
             "expected": "(?i)^.*\\b3\\.3\\.3\\.3\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -864,7 +864,7 @@
             "expected": "(?i)^.*\\b3\\.3\\.3\\.3\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -888,7 +888,7 @@
             "expected": "(?i)^.*\\b3\\.3\\.3\\.3\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -912,7 +912,7 @@
             "expected": "(?i)^.*\\b3\\.3\\.3\\.3\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -936,7 +936,7 @@
             "expected": "(?i)^.*\\b3\\.3\\.3\\.3\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -960,7 +960,7 @@
             "expected": "(?i)^.*\\b3\\.3\\.3\\.3\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -984,7 +984,7 @@
             "expected": "(?i)^.*\\b3\\.3\\.3\\.3\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1008,7 +1008,7 @@
             "expected": "(?i)^.*\\b3\\.3\\.3\\.3\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1032,7 +1032,7 @@
             "expected": "(?i)^.*\\b3\\.3\\.3\\.3\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
@@ -1073,7 +1073,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1100,7 +1100,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1127,7 +1127,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1154,7 +1154,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1181,7 +1181,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1208,7 +1208,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1235,7 +1235,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1262,7 +1262,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1289,7 +1289,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1316,7 +1316,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
@@ -1354,7 +1354,7 @@
             "expected": "R2",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1378,7 +1378,7 @@
             "expected": "R2",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1402,7 +1402,7 @@
             "expected": "R2",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1426,7 +1426,7 @@
             "expected": "R2",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1450,7 +1450,7 @@
             "expected": "R2",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1474,7 +1474,7 @@
             "expected": "R2",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1498,7 +1498,7 @@
             "expected": "R2",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1522,7 +1522,7 @@
             "expected": "R2",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1546,7 +1546,7 @@
             "expected": "R2",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1570,7 +1570,7 @@
             "expected": "R2",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
@@ -1608,7 +1608,7 @@
             "expected": 3,
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1632,7 +1632,7 @@
             "expected": 3,
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1656,7 +1656,7 @@
             "expected": 3,
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1680,7 +1680,7 @@
             "expected": 3,
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1704,7 +1704,7 @@
             "expected": 3,
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1728,7 +1728,7 @@
             "expected": 3,
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1752,7 +1752,7 @@
             "expected": 3,
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1776,7 +1776,7 @@
             "expected": 3,
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1800,7 +1800,7 @@
             "expected": 3,
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1824,7 +1824,7 @@
             "expected": 3,
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
@@ -1862,7 +1862,7 @@
             "expected": "^.*\\b10\\.0\\.23\\.2\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1886,7 +1886,7 @@
             "expected": "^.*\\b10\\.0\\.23\\.2\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1910,7 +1910,7 @@
             "expected": "^.*\\b10\\.0\\.23\\.2\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1934,7 +1934,7 @@
             "expected": "^.*\\b10\\.0\\.23\\.2\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1958,7 +1958,7 @@
             "expected": "^.*\\b10\\.0\\.23\\.2\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -1982,7 +1982,7 @@
             "expected": "^.*\\b10\\.0\\.23\\.2\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2006,7 +2006,7 @@
             "expected": "^.*\\b10\\.0\\.23\\.2\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2030,7 +2030,7 @@
             "expected": "^.*\\b10\\.0\\.23\\.2\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2054,7 +2054,7 @@
             "expected": "^.*\\b10\\.0\\.23\\.2\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2078,7 +2078,7 @@
             "expected": "^.*\\b10\\.0\\.23\\.2\\b",
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
@@ -2118,7 +2118,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2144,7 +2144,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2170,7 +2170,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2196,7 +2196,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2222,7 +2222,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2248,7 +2248,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2274,7 +2274,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2300,7 +2300,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2326,7 +2326,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2352,7 +2352,7 @@
             ],
             "passed": true,
             "reason_code": "passed",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
@@ -2399,7 +2399,7 @@
             "expected": "(?i)^\\s*match\\b.*\\b10\\b.*\\b40\\b",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2432,7 +2432,7 @@
             "expected": "(?i)^\\s*match\\b.*\\b10\\b.*\\b40\\b",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2465,7 +2465,7 @@
             "expected": "(?i)^\\s*match\\b.*\\b10\\b.*\\b40\\b",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2498,7 +2498,7 @@
             "expected": "(?i)^\\s*match\\b.*\\b10\\b.*\\b40\\b",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2531,7 +2531,7 @@
             "expected": "(?i)^\\s*match\\b.*\\b10\\b.*\\b40\\b",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2564,7 +2564,7 @@
             "expected": "(?i)^\\s*match\\b.*\\b10\\b.*\\b40\\b",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2597,7 +2597,7 @@
             "expected": "(?i)^\\s*match\\b.*\\b10\\b.*\\b40\\b",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2630,7 +2630,7 @@
             "expected": "(?i)^\\s*match\\b.*\\b10\\b.*\\b40\\b",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2663,7 +2663,7 @@
             "expected": "(?i)^\\s*match\\b.*\\b10\\b.*\\b40\\b",
             "passed": false,
             "reason_code": "wrong_answer",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2696,7 +2696,7 @@
             "expected": "(?i)^\\s*match\\b.*\\b10\\b.*\\b40\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
@@ -2724,7 +2724,7 @@
             "expected": "(?i)^\\s*yes\\b.*\\br3\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2738,7 +2738,7 @@
             "expected": "(?i)^\\s*yes\\b.*\\br3\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2752,7 +2752,7 @@
             "expected": "(?i)^\\s*yes\\b.*\\br3\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2766,7 +2766,7 @@
             "expected": "(?i)^\\s*yes\\b.*\\br3\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2780,7 +2780,7 @@
             "expected": "(?i)^\\s*yes\\b.*\\br3\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2794,7 +2794,7 @@
             "expected": "(?i)^\\s*yes\\b.*\\br3\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2808,7 +2808,7 @@
             "expected": "(?i)^\\s*yes\\b.*\\br3\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2822,7 +2822,7 @@
             "expected": "(?i)^\\s*yes\\b.*\\br3\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2836,7 +2836,7 @@
             "expected": "(?i)^\\s*yes\\b.*\\br3\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2850,7 +2850,7 @@
             "expected": "(?i)^\\s*yes\\b.*\\br3\\b",
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
@@ -2910,7 +2910,7 @@
             ],
             "passed": false,
             "reason_code": "missing_or_invalid_evidence",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -2956,7 +2956,7 @@
             ],
             "passed": false,
             "reason_code": "missing_or_invalid_evidence",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -3002,7 +3002,7 @@
             ],
             "passed": false,
             "reason_code": "missing_or_invalid_evidence",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -3048,7 +3048,7 @@
             ],
             "passed": false,
             "reason_code": "missing_or_invalid_evidence",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -3094,7 +3094,7 @@
             ],
             "passed": false,
             "reason_code": "missing_or_invalid_evidence",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -3140,7 +3140,7 @@
             ],
             "passed": false,
             "reason_code": "missing_or_invalid_evidence",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -3186,7 +3186,7 @@
             ],
             "passed": false,
             "reason_code": "missing_or_invalid_evidence",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -3232,7 +3232,7 @@
             ],
             "passed": false,
             "reason_code": "missing_or_invalid_evidence",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -3278,7 +3278,7 @@
             ],
             "passed": false,
             "reason_code": "missing_or_invalid_evidence",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         },
         {
@@ -3324,7 +3324,7 @@
             ],
             "passed": false,
             "reason_code": "abstained",
-            "source": "frozen_evaluation"
+            "source": "stored_frozen_verdict"
           }
         }
       ]
