@@ -26,7 +26,7 @@ export default function Home() {
             <div className="floorPool" aria-hidden="true" />
             <nav className="roomNav" aria-label="Primary navigation">
               <a className="wordmark" href="#top" aria-label="Jason's Safe Space home">JS<span>/SAFE SPACE</span></a>
-              <div className="navLinks"><a href="#projects">Projects</a><a href="#about">About</a><a href="mailto:jjsanchez1101@gmail.com">Contact</a></div>
+              <div className="navLinks"><a href="#projects">Projects</a><a href="#resumes">Resumes</a><a href="#about">About</a><a href="mailto:jjsanchez1101@gmail.com">Contact</a></div>
             </nav>
             <div className="safeSpaceCopy">
               <p className="kicker"><span /> NEW JERSEY · PERSONAL LAB</p>
@@ -81,9 +81,34 @@ export default function Home() {
           ))}
         </div>
       </section>
+      <section className="resumesSection" id="resumes">
+        <div className="sectionHeading"><p>DOWNLOAD / 2026</p><h2>Resumes.</h2></div>
+        <div className="resumeGrid">
+            <article className="resumeCard">
+              <h3>Data Analyst | AI Evaluation</h3>
+              <a className="resumePreview" href="/resumes/Jason_Sanchez_Data_AI_Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Data Analyst and AI Evaluation resume PDF">
+                <img src="/resumes/Jason_Sanchez_Data_AI_Resume.webp" alt="First page of Jason Sanchez's Data Analyst and AI Evaluation resume" width={1082} height={1400} loading="lazy" />
+              </a>
+              <div className="resumeActions">
+                <a href="/resumes/Jason_Sanchez_Data_AI_Resume.pdf" target="_blank" rel="noopener noreferrer">View PDF ↗</a>
+                <a href="/resumes/Jason_Sanchez_Data_AI_Resume.docx" download>Download DOCX ↓</a>
+              </div>
+            </article>
+            <article className="resumeCard">
+              <h3>SOC Analyst | Security Operations</h3>
+              <a className="resumePreview" href="/resumes/Jason_Sanchez_Security_Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="View SOC Analyst and Security Operations resume PDF">
+                <img src="/resumes/Jason_Sanchez_Security_Resume.webp" alt="First page of Jason Sanchez's SOC Analyst and Security Operations resume" width={1082} height={1400} loading="lazy" />
+              </a>
+              <div className="resumeActions">
+                <a href="/resumes/Jason_Sanchez_Security_Resume.pdf" target="_blank" rel="noopener noreferrer">View PDF ↗</a>
+                <a href="/resumes/Jason_Sanchez_Security_Resume.docx" download>Download DOCX ↓</a>
+              </div>
+            </article>
+        </div>
+      </section>
       <section className="aboutSection" id="about">
         <p>ABOUT THE BUILDER</p><h2>Computer Science graduate focused on the intersection of applied machine learning and network security.</h2>
-        <div className="aboutLinks"><a href="mailto:jjsanchez1101@gmail.com">Email ↗</a><a href="https://linkedin.com/in/jason-sanchez-b82687275">LinkedIn ↗</a></div>
+        <div className="aboutLinks"><a href="mailto:jjsanchez1101@gmail.com">Email ↗</a><a href="https://linkedin.com/in/jsanchez1101">LinkedIn ↗</a></div>
       </section>
     </main>
   );
