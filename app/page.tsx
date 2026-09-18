@@ -83,6 +83,7 @@ export default function Home() {
       </section>
       <section className="resumesSection" id="resumes">
         <div className="sectionHeading"><p>DOWNLOAD / 2026</p><h2>Resumes.</h2></div>
+        <p className="resumeIntro">Two role-focused views of the same work: finding useful signals in noisy data, testing where systems fail, and grounding decisions in evidence. One emphasizes AI and data evaluation; the other emphasizes detection and network analysis.</p>
         <div className="resumeGrid">
             <article className="resumeCard">
               <h3>Data Analyst | AI Evaluation</h3>
@@ -107,8 +108,13 @@ export default function Home() {
         </div>
       </section>
       <section className="aboutSection" id="about">
-        <p>ABOUT THE BUILDER</p><h2>Computer Science graduate focused on the intersection of applied machine learning and network security.</h2>
-        <div className="aboutLinks"><a href="mailto:jjsanchez1101@gmail.com">Email ↗</a><a href="https://linkedin.com/in/jsanchez1101">LinkedIn ↗</a></div>
+        <p>ABOUT THE BUILDER</p>
+        <h2>I work where security, data, and AI evaluation meet.</h2>
+        <div className="aboutCopy">
+          <p>I’m a Rutgers Computer Science graduate who builds and evaluates systems for messy, real-world conditions. My projects span DNS exfiltration detection, network automation, and AI evaluation, but they share one question: when a system raises a signal or gives an answer, how do we know it is worth trusting?</p>
+          <p>In detection work, I’ve tuned thresholds against a false-positive budget and tested benign traffic that could trigger alerts. In the NetOps agent, I grounded answers in live router output and measured whether performance held up across repeated trials. I’m looking for an entry-level role in security operations or AI/data evaluation where I can use that same discipline to investigate, measure, and improve systems people depend on.</p>
+        </div>
+        <div className="aboutLinks"><a href="mailto:jjsanchez1101@gmail.com">Email ↗</a><a href="https://github.com/jsanchez1101" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://linkedin.com/in/jsanchez1101" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
       </section>
     </main>
   );
