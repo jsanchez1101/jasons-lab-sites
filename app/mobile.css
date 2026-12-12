@@ -1,0 +1,150 @@
+/* Phone layer. Loaded last, so it only overrides what the desktop styles get wrong on a narrow screen:
+   text under ~11px, tap targets under ~40px, text running into the room illustration, oversized empty space. */
+
+@media (max-width: 600px) {
+  /* ---------- Home: the room ---------- */
+  .roomNav { top: 3%; }
+  .wordmark span { display: none; }                       /* "JS" alone; the headline right below says safe space */
+  .navLinks { gap: 14px; }
+  .navLinks a { padding: 14px 0; font-size: 11px; letter-spacing: .04em; color: rgba(255, 245, 232, .86); }
+
+  .kicker { font-size: 11px; }
+  .safeSpaceCopy .intro { width: 100%; font-size: 15px; line-height: 1.55; }
+  .shelf { display: none; }                               /* its books sat on top of the intro text */
+
+  /* The rack is how you open a project from the room: make its units readable and tappable. */
+  .rack { left: 4%; bottom: 6%; width: 38%; height: 31%; padding: 7px 6px; border-width: 3px; }
+  .rackProject { height: 28%; margin-bottom: 5%; padding-inline: 8px; gap: 6px; font-size: 10px; letter-spacing: .02em; }
+  .rackProject small { display: inline; margin-right: 4px; }
+  .rackProject b { width: 6px; height: 6px; }
+  .desk { width: 60%; left: 38%; bottom: 13%; }
+  .monitorOne { left: 4%; }.monitorTwo { right: 4%; }
+  .monitor { width: 44%; padding: 6px; border-width: 4px; }
+  .monitor .monitorTitle { font-size: 7px; }
+  .window { right: 5%; width: 40%; }
+  .rug { left: 30%; width: 66%; }
+
+  .roomStatus { font-size: 11px; }
+
+  /* ---------- Home: sections ---------- */
+  .sectionHeading { margin-bottom: 26px; padding-bottom: 18px; }
+  .sectionHeading p, .aboutSection > p { font-size: 11px; }
+  .projectGrid { gap: 14px; }
+  .projectCard { min-height: 0; padding: 22px 20px 24px; }
+  .projectCard > p { margin: 18px 0 10px; font-size: 11px; }
+  .cardTop { font-size: 12px; }
+  .projectCard strong { margin-top: 14px; font-size: 15px; }
+  .projectCard small { margin-top: 0; padding-top: 16px; font-size: 15px; line-height: 1.6; }
+
+  .resumeIntro { margin-bottom: 26px; }
+  .resumeCard { padding: 18px; }
+  .resumeCard h3 { margin-bottom: 16px; font-size: 26px; }
+  .resumePreview { padding: 8px; }
+  .resumeActions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .resumeActions a { margin-top: 14px; padding: 14px 10px; text-align: center; font-size: 13px; }
+
+  .aboutSection h2 { font-size: 34px; }
+  .aboutLinks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .aboutLinks a { padding: 15px 6px; text-align: center; font-size: 12px; }
+
+  /* ---------- Project pages ---------- */
+  .caseNav { padding-block: 14px; }
+  .caseNav > a:last-child { padding: 14px 0; font-size: 11px; }
+  .caseHero { padding-top: 54px; padding-bottom: 60px; }
+  .caseHero > p:first-of-type, .caseHero > span { font-size: 11px; line-height: 1.5; }
+  .caseHero h1 { margin: 26px 0 24px; }
+  .caseResult small { font-size: 11px; }
+  .caseSummary { margin-top: 26px; font-size: 17px; line-height: 1.6; }
+  .stackRow { gap: 6px; margin-top: 26px; }
+  .stackRow span { padding: 8px 10px; font-size: 11px; }
+
+  .visualSection { padding: 56px 18px 64px; }
+  .visualLabel span { font-size: 11px; }
+  .visualLabel p { font-size: 14px; }
+  .chartHeader, .traceHeader { gap: 10px; font-size: 10px; line-height: 1.4; }
+  .chartScale { left: -30px; font-size: 10px; }
+  .barChart { margin-left: 26px; }                          /* room for the axis numbers, which were cut off */
+  .barGroup p { height: auto; font-size: 10px; }
+  .auditStrip { font-size: 10px; }
+  .thresholdLine { font-size: 10px; }
+  .eveCloud small, .routerNode small, .routerNode i { font-size: 10px; }
+  .agentConsole { font-size: 12px; }
+  .agentConsole small { font-size: 10px; }
+  .visualLegend { font-size: 10px; }
+  .lifReplay figcaption { font-size: 10px; }
+  .thinkingHeader { font-size: 11px; }
+  .sensorRow span { font-size: 10px; }
+  .motorReadout > div { font-size: 10px; grid-template-columns: 56px minmax(40px,1fr) 44px 44px; }
+  .motorReadout > div > small { font-size: 9px; }
+  .decisionResult span, .decisionResult small, .thinkingCopy span { font-size: 10px; }
+  .thinkingCopy { font-size: 14px; }
+  .traceControls button { min-height: 40px; font-size: 11px; }
+  .traceNote { font-size: 10px; }
+
+  /* Three big numbers each took a near-empty full-screen band: put them side by side. */
+  .caseMetrics { grid-template-columns: auto auto auto; }   /* columns size to their number, so "19.52 ± 9.85" stays one line */
+  .caseMetrics div { padding: 26px 8px; border-bottom: 0; border-right: 1px solid rgba(239,232,218,.14); text-align: center; }
+  .caseMetrics div:last-child { border-right: 0; }
+  .caseMetrics strong { font-size: 22px; white-space: nowrap; }
+  .caseMetrics span { font-size: 10px; letter-spacing: .04em; line-height: 1.35; }
+
+  .caseNarrative { padding: 60px 18px; gap: 40px; }
+  .caseNarrative article > span, .sourceSection > div > p { font-size: 11px; }
+  .caseNarrative p { font-size: 16px; }
+  .sourceSection { padding: 56px 18px; gap: 40px; }
+  .sourceSection li { font-size: 15px; }
+  .sourceCta a { padding: 18px; font-size: 14px; }
+  .caseFooter { font-size: 11px; }
+  .caseFooter > a:first-child { padding: 12px 0; }
+  .nextProject { font-size: 20px; }
+  .nextProject small { font-size: 10px; }
+
+  /* ---------- NetOps benchmark explorer ---------- */
+  .trajectoryNav { font-size: 11px; }
+  .trajectoryHero > p:first-child, .trajectoryMethod > p, .explorerHeading p, .runCard span,
+  .failureAnalysis span, .trajectoryProvenance > div > p { font-size: 11px; line-height: 1.4; }
+  .trajectoryHeadline span { font-size: 10px; line-height: 1.3; }
+
+  .explorerSection { padding-top: 56px; }
+  .dashboardMetrics span { font-size: 10px; }
+  .dashboardMetrics small { font-size: 12px; }
+  .dashboardPanel > header { flex-wrap: wrap; gap: 8px; padding: 18px 16px 0; font-size: 11px; }
+  .dashboardPanel > header small { font-size: 10px; }
+  .topologyPanel > p { font-size: 11px; }
+  .topologyPanel svg { min-height: 0; }
+  /* The diagram scales to ~60% on a phone: draw its labels bigger so they land near 10px. */
+  .overviewCloudLabel, .overviewRouterId, .overviewArea { font-size: 15px; }
+  .overviewLink text { font-size: 13px; }
+  .overviewRouter text { font-size: 17px; }
+  .overviewMatrix button { min-height: 0; }
+  .overviewMatrix button > span { font-size: 11px; }
+  .overviewMatrix button > b { font-size: 13px; }
+  .overviewMatrix button > small { font-size: 10px; }
+  .overviewMatrix button > small strong { font-size: 12px; }
+  .difficultyBreakdown span { font-size: 10px; line-height: 1.3; }
+
+  .explorerHeading button { padding: 14px 0; font-size: 11px; }
+  .taskRail { gap: 6px; }
+  .taskRail button span { font-size: 11px; }
+  .runLoading { font-size: 11px; }
+  .runCard > header > strong small { font-size: 10px; }
+  .attemptRail { gap: 8px; }
+  .attemptRail button { width: 40px; height: 40px; font-size: 12px; }
+  .evidencePanel > div > p { font-size: 12px; }
+  .evidencePanel pre { font-size: 11px; }
+  .answerPanel > div p { font-size: 12px; }
+  .answerPanel > div small { font-size: 10px; }
+  .ccnaLayer > header > p { font-size: 11px; }
+  .trajectoryProvenance dt { font-size: 10px; }
+  .trajectoryProvenance dd { font-size: 12px; }
+  .trajectoryFooter { font-size: 11px; }
+
+  /* The evaluator code ran off the right edge at 9px: wrap it instead, at a readable size. */
+  .evaluationCode { gap: 28px; padding-block: 56px; }
+  .evaluationCode > div > p:first-child { font-size: 11px; }
+  .evaluationCode pre { padding: 16px 14px; font-size: 11px; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
+}
+
+@media (max-width: 600px) {
+  .wordmark { display: inline-block; padding: 12px 14px 12px 0; }   /* a thumb-sized target for "home" */
+}
